@@ -6,6 +6,7 @@ For example:
 ### SCENARIO 1:  CUSTOMER SERVICES IN A PHONE COMPANY
 Most data is related to customer queries, for example about invoices and billing. 
 
+![Overview_schema_example_1](https://user-images.githubusercontent.com/61159307/78473017-14498500-7746-11ea-92b2-6b486238aee6.png)
 
 * Logical Unit = Customer.
 * Main Object = Customer.
@@ -14,6 +15,8 @@ Most data is related to customer queries, for example about invoices and billing
 
 ### SCENARIO 2: DEVICE LU 
 Services are provided in a phone lab and most data is stored on a device.
+
+![Overview_Schema_example_2](https://user-images.githubusercontent.com/61159307/78473020-17447580-7746-11ea-988d-68fa73fa39b3.png)
 
 * Logical Unit = Device.
 * Main Object = Device.
@@ -41,12 +44,12 @@ When defining an LU, carefully analyze the requirements of the project and the n
     * Types of information required. 
     * Level of the information, like customer, location or device. 
 2. Check that the LU structure will provide the required data. For example:
-    * If the majority of data needed is on a customer level, define the **Customer **as the **Root Entity**. 
-    * If the majority of data needed is about the device, define the **Device **as the **Root Entity**.
+    * If the majority of data needed is on a customer level, define the **Customer**as the **Root Entity**. 
+    * If the majority of data needed is about the device, define the **Device**as the **Root Entity**.
 
 ## FOLLOWING THE INNER STRUCTURE OF THE SOURCE
 When building an LU, consider the logical structure and the main entity of each source. 
-For example: if the main entity of the **Ordering DB** is the **Order ID**, select the **Order **as the **Main Business Entity** when building an LU above the Ordering DB.  
+For example: if the main entity of the **Ordering DB** is the **Order ID**, select the **Order**as the **Main Business Entity** when building an LU above the Ordering DB.  
 
  
 ## GENERAL RECOMMENDATIONS FOR DESIGNING LU  
