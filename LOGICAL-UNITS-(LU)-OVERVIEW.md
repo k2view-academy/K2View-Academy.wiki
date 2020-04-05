@@ -3,7 +3,7 @@ Logical Units (LU) are hierarchical presentations of the data related to a defin
 In each LU one business entity is defined as the single Main Business Object while the remaining entities are considered as its related Subordinate Entities. 
 
 For example: 
-## SCENARIO 1:  CUSTOMER SERVICES IN A PHONE COMPANY
+### SCENARIO 1:  CUSTOMER SERVICES IN A PHONE COMPANY
 Most data is related to customer queries, for example about invoices and billing. 
 
 
@@ -12,7 +12,7 @@ Most data is related to customer queries, for example about invoices and billing
 * Subordinate Entity 1 = Subscriber holding data related to Offers and Devices.
 * Subordinate Entity 2 = Account holding data related to Invoices and Payments. 
 
-## SCENARIO 2: DEVICE LU 
+### SCENARIO 2: DEVICE LU 
 Services are provided in a phone lab and most data is stored on a device.
 
 * Logical Unit = Device.
@@ -22,7 +22,7 @@ Services are provided in a phone lab and most data is stored on a device.
 Click to learn how to Define a Logical Unit.
 
 
-# WHAT ARE LOGICAL UNIT TYPES (LUT) AND LOGICAL UNIT INSTANCES (LUI)?
+## WHAT ARE LOGICAL UNIT TYPES (LUT) AND LOGICAL UNIT INSTANCES (LUI)?
 * An LUT specifies the type of LU representing business-oriented data like Customer, Product or Patient. An LUT is defined and configured in Fabric Studio.
 * An LUI is an instance of an LUT like Customer 123, Product N23RX or Patient 2344433456. Each LUI is stored in a separate SQLite file micro-database.
 * LU data is accessed at an LU instance level. The SQL statements executed on the LU tables return the data of the instance in the scope of the Fabric session. Therefore, the Get instance command must be executed before executing SQL statements on the LU.
@@ -30,35 +30,35 @@ Click for more information about LU Schema window.
 Click for more information about the Get Instance Command.
 Click for more information about the Storage and Management of LU Instances.
 
-# WHAT SHOULD I KNOW BEFORE BUILDING AN LU?
+## WHAT SHOULD I KNOW BEFORE BUILDING AN LU?
 When defining an LU, carefully analyze the requirements of the project and the number of LU needed for each business entity. 
 * Define the business need and the level of data that is exposed. 
 * Analyze the main business entity of the source.
 
-# BUSINESS NEEDS AND THE LEVEL OF DATA EXPOSED
+## BUSINESS NEEDS AND THE LEVEL OF DATA EXPOSED
 1. Learn about the project requirements. For example:
-1. 1. Most common data retrieval scenarios.
-1. 1. Types of information required. 
-1. 1. Level of the information, like customer, location or device. 
+* * Most common data retrieval scenarios.
+* * Types of information required. 
+* * Level of the information, like customer, location or device. 
 1. Check that the LU structure will provide the required data. For example:
-1. 1. If the majority of data needed is on a customer level, define the Customer as the Root Entity. 
-1. 1. If the majority of data needed is about the device, define the Device as the Root Entity.
+* * If the majority of data needed is on a customer level, define the **Customer **as the **Root Entity**. 
+* * If the majority of data needed is about the device, define the **Device **as the **Root Entity**.
 
-# FOLLOWING THE INNER STRUCTURE OF THE SOURCE
+## FOLLOWING THE INNER STRUCTURE OF THE SOURCE
 When building an LU, consider the logical structure and the main entity of each source. 
-For example: if the main entity of the Ordering DB is the Order ID, select the Order as the Main Business Entity when building an LU above the Ordering DB.  
+For example: if the main entity of the **Ordering DB** is the **Order ID**, select the **Order **as the **Main Business Entity** when building an LU above the Ordering DB.  
 
  
-# GENERAL RECOMMENDATIONS FOR DESIGNING LU  
+## GENERAL RECOMMENDATIONS FOR DESIGNING LU  
 1.	Define the LU to be as small as possible to enable more efficiency during: 
-a.	Maintenance of LU holding multiple tables.
-b.	Data synchronization of tables when updating data. 
-c.	Tuning the migration process - working on small LU simultaneously in comparison to large LU. 
+* * Maintenance of LU holding multiple tables.
+* * Data synchronization of tables when updating data. 
+* * Tuning the migration process - working on small LU simultaneously in comparison to large LU. 
 2.	Build a separate LU for each source and get the data from several LU types if needed.
 3.	Incorporate several source systems into one LU, for example in the following scenarios:
-a.	Small amount of data per instance in each source system. 
-b.	API extracting data from Fabric need data from multiple sources. 
-c.	When implementing a real-time action based on an event like a Golden Gate update, and the action depends on multiple data systems.
+* * Small amount of data per instance in each source system. 
+* * API extracting data from Fabric need data from multiple sources. 
+* * When implementing a real-time action based on an event like a Golden Gate update, and the action depends on multiple data systems.
 
 
 
