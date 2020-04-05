@@ -72,5 +72,7 @@ You can customize your window by adding or deleting toolbars to/from diagram win
   | Update Tables from Database.   When clicked, the LU tables schema is refreshed from the   source DB. This action is needed if the schema of the LU tables has been updated   in the source DB.   Note: only current tables are updated. Tables are added   or deleted from a LU manually.
   | Refresh Items, refreshes items from an implementation   into the LU schema.
 
+Click for more information about Group and Ungroup SubGraph Objects.
+Click for more information about Fabric Studio Diagrams Toolbars.
 
 
