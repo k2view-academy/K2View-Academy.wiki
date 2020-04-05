@@ -1,0 +1,19 @@
+A new Logical Unit can be added by either:
+* Creating a new Logical Unit.
+* Duplicating a Logical Unit and saving it. 
+
+### HOW DO I CREATE A NEW LOGICAL UNIT?
+1. Go to Projects Tree, right click Logical Units and then click New Logical Unit to open the Logical Unit dialog box. 
+2. Enter the Name of the new Logical Unit. 
+3. Do either: 
+    * Check Open LU Auto Discovery to create the LU using the Auto Discovery Wizard. 
+    * Do not check Open LU Auto Discovery and manually build the Logical Unit. 
+4. Click OK.
+
+Click for more information about the LU Creation Steps.
+Click for more information about the Auto Discovery Wizard.
+
+### HOW DO I DUPLICATE A LOGICAL UNIT?
+1. Go to the Project Tree, right click the Logical Unit to open the Logical Unit dialog box. 
+2. Enter the Name of the new (duplicated) Logical Unit. 
+3. Click OK.  
