@@ -1,0 +1,17 @@
+### HOW DO I DEFINE THE ROOT TABLE AND INSTANCE ID COLUMN IN AN LU SCHEMA?
+Tables in a Logical Unit schema are displayed according to hierarchy, where all tables are related to the same root table.  
+When creating a logical unit using the Auto Discovery Wizard, the root table is defined according to the selected root table in the Wizard. 
+If you are not using the Auto Discovery Wizard, do the following:
+1. Go to the **Project Tree**, select the **Logical Unit** and double click the **Schema** to open the **Logical Unit** screen.
+2. Create the **LU table** and add the **table** to the **LU schema**.
+3. Right click the **table header** and then click **Set as:** **Root**.
+4. Double click the **table header** of the **root table** and then edit the **table settings**.
+5. Click the **Instance PK Column** settings, and then click the **table column** defining the **main identifier** of the table.
+
+**NOTE**
+In the **Input Arguments** of the root table only one field can be defined as **True**. This field is populated by the **Instance ID**. 
+
+Click for more information about the Auto Discovery Wizard.
+Click for more information about creating LU tables.
+Click for more information about Adding / Delete a Table to / from an LU Schema.
+Click for more information about building LU Hierarchy and Linking Table Populations.
