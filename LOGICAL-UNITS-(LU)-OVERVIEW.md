@@ -37,7 +37,7 @@ When defining an LU, carefully analyze the requirements of the project and the n
 
 ## BUSINESS NEEDS AND THE LEVEL OF DATA EXPOSED
 1. Learn about the project requirements. For example:
-* * Most common data retrieval scenarios.
+    * Most common data retrieval scenarios.
 * * Types of information required. 
 * * Level of the information, like customer, location or device. 
 1. Check that the LU structure will provide the required data. For example:
