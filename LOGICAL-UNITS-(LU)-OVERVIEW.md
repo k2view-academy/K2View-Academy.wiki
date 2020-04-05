@@ -38,11 +38,11 @@ When defining an LU, carefully analyze the requirements of the project and the n
 ## BUSINESS NEEDS AND THE LEVEL OF DATA EXPOSED
 1. Learn about the project requirements. For example:
     * Most common data retrieval scenarios.
-* * Types of information required. 
-* * Level of the information, like customer, location or device. 
-1. Check that the LU structure will provide the required data. For example:
-* * If the majority of data needed is on a customer level, define the **Customer **as the **Root Entity**. 
-* * If the majority of data needed is about the device, define the **Device **as the **Root Entity**.
+    * Types of information required. 
+    * Level of the information, like customer, location or device. 
+2. Check that the LU structure will provide the required data. For example:
+    * If the majority of data needed is on a customer level, define the **Customer **as the **Root Entity**. 
+    * If the majority of data needed is about the device, define the **Device **as the **Root Entity**.
 
 ## FOLLOWING THE INNER STRUCTURE OF THE SOURCE
 When building an LU, consider the logical structure and the main entity of each source. 
@@ -51,14 +51,14 @@ For example: if the main entity of the **Ordering DB** is the **Order ID**, sele
  
 ## GENERAL RECOMMENDATIONS FOR DESIGNING LU  
 1.	Define the LU to be as small as possible to enable more efficiency during: 
-* * Maintenance of LU holding multiple tables.
-* * Data synchronization of tables when updating data. 
-* * Tuning the migration process - working on small LU simultaneously in comparison to large LU. 
+    * Maintenance of LU holding multiple tables.
+    * Data synchronization of tables when updating data. 
+    * Tuning the migration process - working on small LU simultaneously in comparison to large LU. 
 2.	Build a separate LU for each source and get the data from several LU types if needed.
 3.	Incorporate several source systems into one LU, for example in the following scenarios:
-* * Small amount of data per instance in each source system. 
-* * API extracting data from Fabric need data from multiple sources. 
-* * When implementing a real-time action based on an event like a Golden Gate update, and the action depends on multiple data systems.
+    * Small amount of data per instance in each source system. 
+    * API extracting data from Fabric need data from multiple sources. 
+    * When implementing a real-time action based on an event like a Golden Gate update, and the action depends on multiple data systems.
 
 
 
