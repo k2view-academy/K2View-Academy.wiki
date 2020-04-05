@@ -61,5 +61,10 @@ Diagram Outline Tab | Displays an overview of the LU structure and enables   sea
 ### LOGICAL UNIT SCHEMA WINDOW TOOLBAR
 By default, the LU Diagram window displays the following toolbar.
 
+![image](https://user-images.githubusercontent.com/61159307/78511902-02e59480-77a9-11ea-9efc-257ac8dfebea.png)
+
+You can customize your window by adding or deleting toolbars to/from diagram windows.
+
+
 
 
