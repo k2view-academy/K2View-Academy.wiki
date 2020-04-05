@@ -1,20 +1,49 @@
 # LOGICAL UNIT - RELATED OBJECTS
 The following objects are located under each Logical Unit (LU) in the Project Tree:
-•	Schema
-•	Java - 
-	Globals
-	Functions 
-•	Resources
-•	Translations
-•	Tables
-•	Parsers
-•	Instance Groups: lists of instances to be migrated into Fabric for the LU 
-•	Broadway
-•	Jobs
-•	IIDFinder 
-OPENING THE LOGICAL UNIT WINDOW
+* Schema
+* Java - 
+    * Globals
+    * Functions 
+* Resources
+* Translations
+* Tables
+* Parsers
+* Instance Groups: lists of instances to be migrated into Fabric for the LU 
+* Broadway
+* Jobs
+* IIDFinder 
+
+### OPENING THE LOGICAL UNIT WINDOW
 Go to the Project Tree, click the Logical Unit and then click the schema to open the Logical Unit window.
-LOGICAL UNIT WINDOW
+
+### LOGICAL UNIT WINDOW
 ![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG)
 
+The Logical Unit window has three main sections:
+* Logical Unit schema.
+* Logical Unit tabs.
+* Logical Unit toolbar. 
+
+### LOGICAL UNIT SCHEMA
+The Logical Unit Schema is a work area where you can define the Logical Unit structure. 
+* A Logical Unit Schema displays a hierarchical representation of all business entities related to a root table.  
+* A Logical Unit contains a root table and a hierarchical structure of the LU tables.
+* Each table can have one or several populations where each population is linked to the parent population of the parent table.
+Click for more information about Logical Unit Tables.
+Click for more information about LU Table Populations.
+
+### CUSTOMER LU SCHEMA EXAMPLE 
+
 https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG
+
+
+•	The main display shows the hierarchy of the tables included in the Logical Unit and the relationships between them.
+•	Each table is displayed with all of its fields in a scrollable table.
+•	Each field is displayed in a separate line, by name with a small colored icon. The icon color indicates the data type of the field:
+* Grey: Blob
+* Red: Text
+* Green: Real
+* Blue: Integer
+
+### LOGICAL UNIT TABS
+
