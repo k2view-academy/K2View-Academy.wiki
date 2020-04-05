@@ -65,7 +65,8 @@ By default, the LU Diagram window displays the following toolbar.
 
 You can customize your window by adding or deleting toolbars to/from diagram windows.
 
-![image](https://user-images.githubusercontent.com/61159307/78511905-0aa53900-77a9-11ea-8402-edd1994e2e16.png)   | Group SubGraph.
+![image](https://user-images.githubusercontent.com/61159307/78511915-15f86480-77a9-11ea-9a46-80070c80f29b.png)
+   | Group SubGraph.
 -- | --
 ![image](https://user-images.githubusercontent.com/61159307/78512002-ac2c8a80-77a9-11ea-94c2-e46fbe186e68.png)   | Ungroup SubGraph.
   | Update Tables from Database.   When clicked, the LU tables schema is refreshed from the   source DB. This action is needed if the schema of the LU tables has been updated   in the source DB.   Note: only current tables are updated. Tables are added   or deleted from a LU manually.
