@@ -37,13 +37,16 @@ Click for more information about LU Table Populations.
 https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG
 
 
-•	The main display shows the hierarchy of the tables included in the Logical Unit and the relationships between them.
-•	Each table is displayed with all of its fields in a scrollable table.
-•	Each field is displayed in a separate line, by name with a small colored icon. The icon color indicates the data type of the field:
-* Grey: Blob
-* Red: Text
-* Green: Real
-* Blue: Integer
+* The main display shows the hierarchy of the tables included in the Logical Unit and the relationships between them.
+* Each table is displayed with all of its fields in a scrollable table.
+* Each field is displayed in a separate line, by name with a small colored icon. The icon color indicates the data type of the field:
+    * Grey: Blob
+    * Red: Text
+    * Green: Real
+    * Blue: Integer
 
 ### LOGICAL UNIT TABS
+
+
+PROPERTIES TAB
 
