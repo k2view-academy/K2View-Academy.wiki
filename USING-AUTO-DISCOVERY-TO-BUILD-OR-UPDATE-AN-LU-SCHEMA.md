@@ -1,0 +1,22 @@
+### HOW DO I DEFINE A NEW LOGICAL UNIT USING AUTO DISCOVERY? 
+
+1. Go to the **Project Tree**, right click **Logical Units** and then click **New Logical Unit** to display the **Logical Unit** dialog box. 
+2. Complete the **Name** field.
+3. By default the **Open LU Auto Discovery** option is checked whereby the Auto Discovery Wizard automatically opens. To manually create an **LU**, uncheck **Open LU Auto Discovery**.  
+4. Click **OK**. 
+
+### HOW DO I ADD THE AUTO DISCOVERY FUNCTIONALITY TO AN EXISTING SCHEMA?
+Auto Discovery allows you to append or override existing LU and can be useful when there is a need to add additional tables to an existing Schema from a different interface. 
+To use the Auto Discovery Wizard to add tables to an LU schema, do either:
+
+**OPTION 1**
+1. Go to the **Project Tree**, right click the **LU Name** and the click **Auto Discovery Wizard**.
+2. Run the **Auto Discovery Wizard**.
+3. When the **Studio** asks you if you want to **override the LU schema**, do the following: 
+    a. Click **YES** to override the existing schema and create a new one based on Auto Discovery.
+    b. Click **NO** to add the tables to the existing schema.
+
+**OPTION 2**
+1. Open the **LU Schema** and right click a **column** in a **table**.
+2. Select **Auto Discovery Wizard**.
+3. Run the **Auto Discovery Wizard**. A new **Grouped SubGraph** of tables is added to the selected column.
