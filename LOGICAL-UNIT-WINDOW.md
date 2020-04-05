@@ -1,4 +1,4 @@
-# LOGICAL UNIT - RELATED OBJECTS
+### LOGICAL UNIT - RELATED OBJECTS
 The following objects are located under each Logical Unit (LU) in the Project Tree:
 * Schema
 * Java - 
@@ -34,7 +34,7 @@ Click for more information about LU Table Populations.
 
 ### CUSTOMER LU SCHEMA EXAMPLE 
 
-https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG
+![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG)
 
 
 * The main display shows the hierarchy of the tables included in the Logical Unit and the relationships between them.
