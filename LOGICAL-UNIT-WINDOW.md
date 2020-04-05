@@ -48,5 +48,12 @@ https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Ov
 ### LOGICAL UNIT TABS
 
 
-PROPERTIES TAB
+
+Properties Tab | Contains the properties on a LU level.
+-- | --
+References Tab | Used to configure[TE2]  the Reference Tables that are accessible from this   Logical Unit.
+Enrichment Order Tab [TE3] | ·      Defines the order of the   Enrichment Functions[TE4]  execution by using the up and down arrows.    ·      Only enrichment functions   that are directly related to specific LU tables are included in the display.
+DB Objects Tab | ·      Displays the list of   objects in the source database according to the DB Interface selected in the DB   Connection [TE5] field.   ·      DB objects can be   refreshed by clicking the Refresh icon adjacent to the DB Connection dropdown   list.    ·      Dragging an object to a diagram   creates a new table in the schema.
+Objects Tab | ·      Displays all table   objects [TE6] defined under the LU tree that are not in the diagram.   ·      Drag the required table   into the Logical Unit diagram area to add it.
+Diagram Outline Tab | Displays an overview of the LU structure and enables   searching for a subset of tables included in the schema.
 
