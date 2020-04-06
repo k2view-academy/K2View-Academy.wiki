@@ -65,7 +65,7 @@ By default, the LU Diagram window displays the following toolbar.
 
 You can customize your window by adding or deleting toolbars to/from diagram windows.
 
-![image](https://user-images.githubusercontent.com/61159307/78573943-fd805c80-7831-11ea-991d-f98b7119c718.png)
+![image](https://user-images.githubusercontent.com/61159307/78574496-bcd51300-7832-11ea-8d51-45b3e1e3486d.png)
 
 [Click for more information about Group and Ungroup SubGraph Objects.](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables)
 Click for more information about Fabric Studio Diagrams Toolbars.
