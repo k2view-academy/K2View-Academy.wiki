@@ -3,12 +3,12 @@ A new Logical Unit can be added by either:
 * Duplicating a Logical Unit and saving it. 
 
 ### How Do I Create a new Logical Unit (LU)?
-1. Go to Projects Tree, right click Logical Units and then click New Logical Unit to open the Logical Unit dialog box. 
-2. Enter the Name of the new Logical Unit. 
+1. Go to **Projects Tree**, right click **Logical Units** and then click **New Logical Unit** to open the **Logical Unit** dialog box. 
+2. Enter the **Name** of the new **Logical Unit**. 
 3. Do either: 
-    * Check Open LU Auto Discovery to create the LU using the Auto Discovery Wizard. 
-    * Do not check Open LU Auto Discovery and manually build the Logical Unit. 
-4. Click OK.
+    * Check **Open LU Auto Discovery** to create the LU using the **Auto Discovery Wizard**. 
+    * Do not check **Open LU Auto Discovery** and manually build the **Logical Unit**. 
+4. Click **OK**.
 
 [Click for more information about the LU Creation Steps.](https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview)
 
