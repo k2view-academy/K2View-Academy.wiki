@@ -30,8 +30,11 @@ Services are provided in a phone lab and most data is stored on a device.
 * An LUT specifies the type of LU representing business-oriented data like Customer, Product or Patient. An LUT is defined and configured in Fabric Studio.
 * An LUI is an instance of an LUT like Customer 123, Product N23RX or Patient 2344433456. Each LUI is stored in a separate SQLite file micro-database.
 * LU data is accessed at an LU instance level. The SQL statements executed on the LU tables return the data of the instance in the scope of the Fabric session. Therefore, the Get instance command must be executed before executing SQL statements on the LU.
+
 [Click for more information about LU Schema window.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window)
+
 Click for more information about the Get Instance Command.
+
 Click for more information about the Storage and Management of LU Instances.
 
 ## What Should I Know Before Building an LU?
