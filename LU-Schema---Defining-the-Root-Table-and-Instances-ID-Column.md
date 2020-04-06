@@ -12,6 +12,9 @@ If you are not using the Auto Discovery Wizard, do the following:
 In the **Input Arguments** of the root table only one field can be defined as **True**. This field is populated by the **Instance ID**. 
 
 Click for more information about the Auto Discovery Wizard.
+
 Click for more information about creating LU tables.
+
 Click for more information about Adding / Delete a Table to / from an LU Schema.
+
 Click for more information about building LU Hierarchy and Linking Table Populations.
