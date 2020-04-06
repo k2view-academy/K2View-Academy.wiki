@@ -20,7 +20,7 @@ Go to the Project Tree, click the Logical Unit and then click the schema to open
 ![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG)
 
 The Logical Unit window has three main sections:
-* Logical Unit schema.
+* [Logical Unit schema.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-schema)
 * Logical Unit tabs.
 * Logical Unit toolbar. 
 
