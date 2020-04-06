@@ -1,8 +1,8 @@
 # <ul>
   <li>Logical Unit (LU) - Overview and Schema
     <ul>
-      <li><a href="https://github.com/K2V-demo/demo1/wiki/What-is-a-Logical-Unit-(LU)%3F">LU Overview</a></li>
-      <li><a href="https://github.com/K2V-demo/demo1/wiki/Source-Analysis-Questionnaire">Create LU Overview</a></li>
+      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview">LU Overview</a></li>
+      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview">Create LU Overview</a></li>
       <li><a href="https://github.com/K2V-demo/demo1/wiki/Source-Analysis-Questionnaire">Logical Unit Schema Window</a></li>
 <li><a href="https://github.com/K2V-demo/demo1/wiki/Source-Analysis-Questionnaire">LU Properties</a></li>
 <li><a href="https://github.com/K2V-demo/demo1/wiki/Source-Analysis-Questionnaire">Create New LU</a></li>
