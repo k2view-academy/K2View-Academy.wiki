@@ -65,15 +65,9 @@ By default, the LU Diagram window displays the following toolbar.
 
 You can customize your window by adding or deleting toolbars to/from diagram windows.
 
-![](C:\Users\User\Documents\K2VIEW\Pictures for GIT)
-![image](https://user-images.githubusercontent.com/61159307/78511915-15f86480-77a9-11ea-9a46-80070c80f29b.png)
-   | Group SubGraph.
---- | --
-![image](https://user-images.githubusercontent.com/61159307/78511915-15f86480-77a9-11ea-9a46-80070c80f29b.png)  | Ungroup SubGraph.
-  | Update Tables from Database.   When clicked, the LU tables schema is refreshed from the   source DB. This action is needed if the schema of the LU tables has been updated   in the source DB.   Note: only current tables are updated. Tables are added   or deleted from a LU manually.
-  | Refresh Items, refreshes items from an implementation   into the LU schema.
+![image](https://user-images.githubusercontent.com/61159307/78573943-fd805c80-7831-11ea-991d-f98b7119c718.png)
 
-Click for more information about Group and Ungroup SubGraph Objects.
+[Click for more information about Group and Ungroup SubGraph Objects.](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables)
 Click for more information about Fabric Studio Diagrams Toolbars.
 
 
