@@ -10,8 +10,9 @@ A new Logical Unit can be added by either:
     * Do not check Open LU Auto Discovery and manually build the Logical Unit. 
 4. Click OK.
 
-Click for more information about the LU Creation Steps.
-Click for more information about the Auto Discovery Wizard.
+[Click for more information about the LU Creation Steps.](https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview)
+
+[Click for more information about the Auto Discovery Wizard.](https://github.com/k2view-academy/K2View-Academy/wiki/Using-Auto-Discovery-to-Build-or-Update-an-LU-Schema)
 
 ### How Do I Duplicate a Logical Unit (LU)?
 1. Go to the Project Tree, right click the Logical Unit to open the Logical Unit dialog box. 
