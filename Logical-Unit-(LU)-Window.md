@@ -1,4 +1,4 @@
-### LOGICAL UNIT - RELATED OBJECTS
+### Logical Unit (LU) - Related Objects
 The following objects are located under each Logical Unit (LU) in the Project Tree:
 * Schema
 * Java - 
@@ -13,10 +13,10 @@ The following objects are located under each Logical Unit (LU) in the Project Tr
 * Jobs
 * IIDFinder 
 
-### OPENING THE LOGICAL UNIT WINDOW
+### Opening the Logical Unit (LU) Window
 Go to the Project Tree, click the Logical Unit and then click the schema to open the Logical Unit window.
 
-### LOGICAL UNIT WINDOW
+### Logical Unit (LU) Window
 ![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG)
 
 The Logical Unit window has three main sections:
@@ -24,7 +24,7 @@ The Logical Unit window has three main sections:
 * Logical Unit tabs.
 * Logical Unit toolbar. 
 
-### LOGICAL UNIT SCHEMA
+### Logical Unit (LU) Schema
 The Logical Unit Schema is a work area where you can define the Logical Unit structure. 
 * A Logical Unit Schema displays a hierarchical representation of all business entities related to a root table.  
 * A Logical Unit contains a root table and a hierarchical structure of the LU tables.
@@ -32,7 +32,7 @@ The Logical Unit Schema is a work area where you can define the Logical Unit str
 Click for more information about Logical Unit Tables.
 Click for more information about LU Table Populations.
 
-### CUSTOMER LU SCHEMA EXAMPLE 
+### Customer LU Schema Example 
 
 ![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG)
 
@@ -45,7 +45,7 @@ Click for more information about LU Table Populations.
     * Green: Real
     * Blue: Integer
 
-### LOGICAL UNIT TABS
+### Logical Unit (LU) Tabs
 
 
 
@@ -58,7 +58,7 @@ Objects Tab | ·      Displays all table   objects  defined under the LU tre
 Diagram Outline Tab | Displays an overview of the LU structure and enables   searching for a subset of tables included in the schema.
 
 
-### LOGICAL UNIT SCHEMA WINDOW TOOLBAR
+### Logical Unit (LU) Schema Window Toolbar
 By default, the LU Diagram window displays the following toolbar.
 
 ![image](https://user-images.githubusercontent.com/61159307/78511902-02e59480-77a9-11ea-9efc-257ac8dfebea.png)
