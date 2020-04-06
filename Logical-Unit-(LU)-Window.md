@@ -6,7 +6,7 @@ The following objects are located under each Logical Unit (LU) in the Project Tr
     * Functions 
 * Resources
 * Translations
-* Tables
+* [Tables](https://github.com/k2view-academy/K2View-Academy/wiki/Adding-a-Table-to-the-LU-Schema)
 * Parsers
 * Instance Groups: lists of instances to be migrated into Fabric for the LU 
 * Broadway
