@@ -1,4 +1,4 @@
-### HOW DO I DEFINE THE ROOT TABLE AND INSTANCE ID COLUMN IN AN LU SCHEMA?
+### How do I Define the Root Table and Instances ID Column in an LU Schema?
 Tables in a Logical Unit schema are displayed according to hierarchy, where all tables are related to the same root table.  
 When creating a logical unit using the Auto Discovery Wizard, the root table is defined according to the selected root table in the Wizard. 
 If you are not using the Auto Discovery Wizard, do the following:
