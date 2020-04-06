@@ -19,4 +19,9 @@ To use the Auto Discovery Wizard to add tables to an LU schema, do either:
 **Option 2**
 1. Open the **LU Schema** and right click a **column** in a **table**.
 2. Select **Auto Discovery Wizard**.
+
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.7_Auto_Discovery_Build_or_Update_Schema/1.7_pic_1.png)
+
 3. Run the **Auto Discovery Wizard**. A new **Grouped SubGraph** of tables is added to the selected column.
+
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.7_Auto_Discovery_Build_or_Update_Schema/1.7_pic_2.png)
