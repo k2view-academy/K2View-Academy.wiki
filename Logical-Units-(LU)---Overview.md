@@ -3,7 +3,7 @@ Logical Units (LU) are hierarchical presentations of the data related to a defin
 In each LU one business entity is defined as the single Main Business Object while the remaining entities are considered as its related Subordinate Entities. 
 
 For example: 
-### Scenario 1:  Customer Services in a Phone Company:
+### Scenario 1-  Customer Services in a Phone Company:
 Most data is related to customer queries, for example about invoices and billing. 
 
 ![Overview_schema_example_1](https://user-images.githubusercontent.com/61159307/78473017-14498500-7746-11ea-92b2-6b486238aee6.png)
@@ -13,7 +13,7 @@ Most data is related to customer queries, for example about invoices and billing
 * Subordinate Entity 1 = Subscriber holding data related to Offers and Devices.
 * Subordinate Entity 2 = Account holding data related to Invoices and Payments. 
 
-### Scenario 2: Device LU:  
+### Scenario 2- Device LU:  
 Services are provided in a phone lab and most data is stored on a device.
 
 ![Overview_Schema_example_2](https://user-images.githubusercontent.com/61159307/78473020-17447580-7746-11ea-988d-68fa73fa39b3.png)
