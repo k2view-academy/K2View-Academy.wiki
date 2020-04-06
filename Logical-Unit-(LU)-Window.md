@@ -17,7 +17,7 @@ The following objects are located under each Logical Unit (LU) in the Project Tr
 Go to the Project Tree, click the Logical Unit and then click the schema to open the Logical Unit window.
 
 ### Logical Unit (LU) Window
-![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Drop%201/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.PNG)
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_Icons.png)
 
 The Logical Unit window has three main sections:
 * [Logical Unit schema.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-schema)
