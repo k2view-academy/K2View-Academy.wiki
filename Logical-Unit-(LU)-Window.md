@@ -29,7 +29,9 @@ The Logical Unit Schema is a work area where you can define the Logical Unit str
 * A Logical Unit Schema displays a hierarchical representation of all business entities related to a root table.  
 * A Logical Unit contains a root table and a hierarchical structure of the LU tables.
 * Each table can have one or several populations where each population is linked to the parent population of the parent table.
+
 [Click for more information about Logical Unit Tables.](https://github.com/k2view-academy/K2View-Academy/wiki/Adding-a-Table-to-the-LU-Schema)
+
 [Click for more information about LU Table Population.](https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations)
 
 ### Customer LU Schema Example 
