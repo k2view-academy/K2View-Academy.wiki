@@ -13,7 +13,11 @@ Click for more information about Fabric as a System of Records.
 **For example:** an ADDRESS LU table is populated by two populations: 
 * Population 1, populates the customer’s billing address. It is linked to the CUSTOMER table and selects source address records using the customer_id setting connected to this population.
 
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Population_Link_Address_to_Customer.png)
+
 * Population 2,  populates the the installation address of each subscription. It is linked to the SUBSCRIBER table and selects the source address records via the subscriber_id setting connected to this population.
+
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Population_Link_Address_to_Subscriber.png)
 
 ## What are the Table Population's input Arguments?
 There are two types of population objects:
