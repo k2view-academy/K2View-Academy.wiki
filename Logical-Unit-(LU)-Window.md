@@ -1,6 +1,6 @@
 ### Logical Unit (LU) - Related Objects
 The following objects are located under each Logical Unit (LU) in the Project Tree:
-* Schema
+* [Schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-schema)
 * Java - 
     * Globals
     * Functions 
