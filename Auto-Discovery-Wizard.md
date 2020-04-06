@@ -34,4 +34,35 @@ Click for more information about Medium Mode Settings.
 
 ### Auto Discovery Settings
 
+Tables Regular Expression Checkbox | Optional. To limit the number of tables included in the   Auto Discovery Wizard, define a subset of the source DB tables to be connected.      A subset is defined using a regular expression that   matches the names of the tables to be included. By default, it is populated   by the schema name of the selected DB.    Example 1: if the schema name is CRM_DB, then this   field is populated by default by ^CRM_DB\.     Example 2: if the regular expression ^CUSTOMER is   defined, the Auto Discovery Wizard searches for relationships only within   tables whose name begins with CUSTOMER.
+-- | --
+Enable Backwards Discovery Checkbox | By default, this checkbox is unchecked. When checked,   the tables, identified by Auto Discovery as the parent tables of the selected   root table, are added to the LU schema as children tables instead of being filtered   out the schema.    See   the example in Step 4 below.
+Medium Mode Parameters | These settings are optional and are only displayed when   Medium Mode is checked in the left pane.
+  | Column Aliases Collections | Define the relationship between fields within different   tables.    You can drag columns from the tables of the selected DB   or edit this field manually.    For example:  If   you populate the alias using CUSTOMER_ID, CUST_ID, CUST_NO, then Auto   Discovery links between these fields even though they have different names.
+  | Virtual Primary Keys | Fields that were not originally defined as primary keys   that are recognized and treated as a primary key by the Auto Discovery Wizard   in addition to the originally defined primary keys.
+  | Primary Keys that are Skipped | Primary keys that need to be ignored or skipped by the   Auto Discovery Wizard.
 
+
+**STEP 4: Check the ERD Diagram**
+Display the suggested ERD diagram and the selected root table (pink) and related tables. Connections are colored:
+* Foreign key connection = blue.
+* Primary key connection = green.
+* Virtual key connection = olive.
+If the selected root table is not defined as the root of the identified ERD, consider changing the selected root table or check the Enable Backwards Discovery checkbox. If not, the created LU includes only the selected root table and its subordinate table. 
+
+**For Example** 
+
+
+The selected root table is CRM_DB.ACTIVITY. However, the Auto Discovery Wizard identifies the CRM_DB.CUSTOMER as the main (root) table of the CRM_DB. 
+When saving the CRM_DB.ACTIVITY table as a root table:
+1. **If Enable Backwards Discovery** is unchecked (default), then Auto Discovery creates the following LU and filters out the remaining tables of the ERD diagram.
+
+
+2. When **Enable Backwards Discovery** is checked, Auto Discovery creates the following LU and links the CUSTOMER table and its subordinate table to the ACTIVITY table.
+
+
+
+### Create the Logical Unit Diagram 
+Display the suggested logical unit diagram and click **Finish** to create the LU. 
+
+Optional: you can check tables out of the LU schema to create them as LU tables and add them manually to your LU if needed. 
