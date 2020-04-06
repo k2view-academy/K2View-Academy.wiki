@@ -9,6 +9,7 @@ The Auto Discovery Wizard can run in two modes:
 **STEP 1: Define the DB Interface**
 The first screen displays a list of all DB interfaces defined in a Fabric project. You need to select the required DB interface for the Auto Discovery process.
 
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_1.png)
 
 1. Click the **DB interface** to display its connection string.
 1. To validate the connection settings, click **Test Connection**. 
@@ -56,6 +57,8 @@ If the selected root table is not defined as the root of the identified ERD, con
 The selected root table is CRM_DB.ACTIVITY. However, the Auto Discovery Wizard identifies the CRM_DB.CUSTOMER as the main (root) table of the CRM_DB. 
 When saving the CRM_DB.ACTIVITY table as a root table:
 1. **If Enable Backwards Discovery** is unchecked (default), then Auto Discovery creates the following LU and filters out the remaining tables of the ERD diagram.
+
+!image]https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_create_lu_diagram.png)
 
 
 2. When **Enable Backwards Discovery** is checked, Auto Discovery creates the following LU and links the CUSTOMER table and its subordinate table to the ACTIVITY table.
