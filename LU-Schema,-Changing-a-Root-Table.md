@@ -6,4 +6,4 @@ A Logical Unit has a hierarchical presentation of tables where all tables are re
 
 Note that you must link the previous root table to a parent table. This can be the new root table.
 
-Click for more information about Defining a Root Table and Instance ID Column.
+[Click for more information about Defining a Root Table and Instance ID Column.](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Defining-the-Root-Table-and-Instances-ID-Column)
