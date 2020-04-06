@@ -22,6 +22,7 @@ Services are provided in a phone lab and most data is stored on a device.
 * Main Object = Device.
 * Subordinate Entity 1 = Subscriber holding data related to Account and Customer. 
 * Subordinate Entity 2 = Offer holding data related to Invoices and Payments.
+
 [Click to learn how to Define a Logical Unit.](https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview)
 
 
