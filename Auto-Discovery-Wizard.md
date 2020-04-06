@@ -6,7 +6,7 @@ The Auto Discovery Wizard can run in two modes:
 
 ## How Do I Use the Auto Discovery Wizard?
 
-**STEP 1: Define the DB Interface**
+### STEP 1: Define the DB Interface
 The first screen displays a list of all DB interfaces defined in a Fabric project. You need to select the required DB interface for the Auto Discovery process.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_1.png)
@@ -15,7 +15,7 @@ The first screen displays a list of all DB interfaces defined in a Fabric projec
 1. To validate the connection settings, click **Test Connection**. 
 1. Click **Next**.
 
-**STEP 2: Define the Root Table and Field**
+### STEP 2: Define the Root Table and Field
 In this step you will select a table and field as the root of the new DB interface and its primary key whereby the root is populated with information about the Logical Unit’s root table and the Instance ID of the LU.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_2.png)
@@ -26,12 +26,12 @@ In this step you will select a table and field as the root of the new DB interfa
 1. Optional: Uncheck **Add schema name to the generated files**. When checked, the Schema Name is concatenated to the LU Table Name.  
 1. Click **Next**.
 
-**STEP 3: Define the Auto Discovery Mode and Settings**
+### STEP 3: Define the Auto Discovery Mode and Settings
 This screen allows you to select the Auto Discovery mode (auto discovery type) and add additional settings to it.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_3.png)
 
-## AUTO DISCOVERY MODE (TYPE):  
+## Auto Discovery Mode (Type):  
 Auto Discovery supports the following modes:
 * **Fast mode** - the default mode. Follow the connections of the physical foreign keys as defined in the selected database to identify the relationships between the database tables. 
 * **Medium mode** – allows you to be more involved in certain aspects of the process and checks the primary key fields in the tables to search for a link between the tables.  
@@ -49,7 +49,7 @@ Medium Mode Parameters | These settings are optional and are only displayed when
   | Primary Keys that are Skipped | Primary keys that need to be ignored or skipped by the   Auto Discovery Wizard.
 
 
-**STEP 4: Check the ERD Diagram**
+### STEP 4: Check the ERD Diagram
 Display the suggested ERD diagram and the selected root table (pink) and related tables. Connections are colored:
 * Foreign key connection = blue.
 * Primary key connection = green.
@@ -62,8 +62,6 @@ If the selected root table is not defined as the root of the identified ERD, con
 The selected root table is CRM_DB.ACTIVITY. However, the Auto Discovery Wizard identifies the CRM_DB.CUSTOMER as the main (root) table of the CRM_DB. 
 When saving the CRM_DB.ACTIVITY table as a root table:
 1. **If Enable Backwards Discovery** is unchecked (default), then Auto Discovery creates the following LU and filters out the remaining tables of the ERD diagram.
-
-![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_create_lu_diagram.png)
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_4.2.png)
 
