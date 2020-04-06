@@ -22,15 +22,15 @@ Go to the Project Tree, click the Logical Unit and then click the schema to open
 The Logical Unit window has three main sections:
 * [Logical Unit schema.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-schema)
 * [Logical Unit tabs.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-tabs)
-* Logical Unit toolbar. 
+* [Logical Unit toolbar.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-schema-window-toolbar) 
 
 ### Logical Unit (LU) Schema
 The Logical Unit Schema is a work area where you can define the Logical Unit structure. 
 * A Logical Unit Schema displays a hierarchical representation of all business entities related to a root table.  
 * A Logical Unit contains a root table and a hierarchical structure of the LU tables.
 * Each table can have one or several populations where each population is linked to the parent population of the parent table.
-Click for more information about Logical Unit Tables.
-Click for more information about LU Table Populations.
+[Click for more information about Logical Unit Tables.](https://github.com/k2view-academy/K2View-Academy/wiki/Adding-a-Table-to-the-LU-Schema)
+[Click for more information about LU Table Population.](https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations)
 
 ### Customer LU Schema Example 
 
@@ -65,6 +65,7 @@ By default, the LU Diagram window displays the following toolbar.
 
 You can customize your window by adding or deleting toolbars to/from diagram windows.
 
+![](C:\Users\User\Documents\K2VIEW\Pictures for GIT)
 ![image](https://user-images.githubusercontent.com/61159307/78511915-15f86480-77a9-11ea-9a46-80070c80f29b.png)
    | Group SubGraph.
 --- | --
