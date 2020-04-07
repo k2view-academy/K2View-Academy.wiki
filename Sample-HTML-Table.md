@@ -1,4 +1,4 @@
-[Inside link](##sub-title)
+[Inside link](#sub-title)
 
 <table>
 <tr>
