@@ -1,7 +1,7 @@
 
-<style>
+<styles>
   h1 {font-size:4px;}
-</style>
+</styles>
 
 <table>
 <tr>
