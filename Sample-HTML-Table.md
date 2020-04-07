@@ -1,20 +1,24 @@
 <table>
 <tr>
    <td>
-1. hello
-1. 1. 2. good bye
+     <ul>
+       <li>first bullet</li>
+       <li>second bullet</li>
+     </ul>
    </td>
    <td>
-      Another cell
+     <ol>
+       <li>item 1</li>
+       <li>item 2</li>
+     </ol>
    </td>
 </tr>
 <tr>
    <td>
-      1. hello
-      2. good bye
+      <img src=""/>
    </td>
    <td>
-      Another cell
+      <a href="https://github.com/k2view-academy/K2View-Academy">A link inside a table</a>
    </td>
 </tr>
 </table>
