@@ -15,7 +15,7 @@
 </tr>
 <tr>
    <td>
-      <img src=""/>
+      <img src="https://www.k2view.com/hubfs/K2View_February2020/Image/Logo.png"/>
    </td>
    <td>
       <a href="https://github.com/k2view-academy/K2View-Academy">A link inside a table</a>
