@@ -1,8 +1,3 @@
-
-<styles>
-  h1 {font-size:4px;}
-</styles>
-
 <table>
 <tr>
    <td>
