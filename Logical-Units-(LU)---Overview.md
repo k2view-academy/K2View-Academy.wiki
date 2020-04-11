@@ -16,7 +16,8 @@ Most data is related to customer queries, for example about invoices and billing
 ### Scenario 2- Device LU:  
 Services are provided in a phone lab and most data is stored on a device.
 
-![Overview_Schema_example_2](https://user-images.githubusercontent.com/61159307/78473020-17447580-7746-11ea-988d-68fa73fa39b3.png)
+![image](https://user-images.githubusercontent.com/61159307/79056729-ee4e4400-7c61-11ea-976c-de55e8df53ee.png)
+
 
 * Logical Unit = Device.
 * Main Object = Device.
