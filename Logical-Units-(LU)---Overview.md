@@ -6,7 +6,7 @@ For example:
 ### Scenario 1-  Customer Services in a Phone Company:
 Most data is related to customer queries, for example about invoices and billing. 
 
-![Overview_schema_example_1](https://user-images.githubusercontent.com/61159307/78473017-14498500-7746-11ea-92b2-6b486238aee6.png)
+![image](https://user-images.githubusercontent.com/61159307/79056687-9adbf600-7c61-11ea-8565-6517a8978820.png)
 
 * Logical Unit = Customer.
 * Main Object = Customer.
