@@ -37,7 +37,8 @@ The Logical Unit Schema is a work area where you can define the Logical Unit str
 
 ### Customer LU Schema Example 
 
-![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.png)
+![image](https://user-images.githubusercontent.com/61159307/79056884-ab8d6b80-7c63-11ea-8170-5c64e03544ed.png)
+
 
 
 * The main display shows the hierarchy of the tables included in the Logical Unit and the relationships between them.
