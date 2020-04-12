@@ -51,15 +51,62 @@ The Logical Unit Schema is a work area where you can define the Logical Unit str
 
 ### Logical Unit (LU) Tabs
 
-
-
-Properties Tab | Contains the properties on a LU level.
--- | --
-References Tab | Used to configure  the Reference Tables that are accessible from this   Logical Unit.
-Enrichment Order Tab  | * Defines the order of the   Enrichment Functions  execution by using the up and down arrows.    * Only enrichment functions   that are directly related to specific LU tables are included in the display.
-DB Objects Tab | ·      Displays the list of   objects in the source database according to the DB Interface selected in the DB   Connection  field.   ·      DB objects can be   refreshed by clicking the Refresh icon adjacent to the DB Connection dropdown   list.    ·      Dragging an object to a diagram   creates a new table in the schema.
-Objects Tab | ·      Displays all table   objects  defined under the LU tree that are not in the diagram.   ·      Drag the required table   into the Logical Unit diagram area to add it.
-Diagram Outline Tab | Displays an overview of the LU structure and enables   searching for a subset of tables included in the schema.
+<table style="width: 547px;">
+<tbody>
+<tr style="mso-yfti-irow: 0; mso-yfti-firstrow: yes; mso-prop-change: 'Einav Velan' 20200412T1629;">
+<td style="width: 119px;">
+<p><strong>Properties Tab&nbsp;</strong></p>
+</td>
+<td style="width: 414px;">
+<p>Contains the properties on a LU level.</p>
+</td>
+</tr>
+<tr style="mso-yfti-irow: 1; mso-prop-change: 'Einav Velan' 20200412T1629;">
+<td style="width: 119px;">
+<p><strong>References Tab</strong></p>
+</td>
+<td style="width: 414px;">
+<p>Used to configure&nbsp; the Reference Tables that are accessible from this Logical Unit.</p>
+</td>
+</tr>
+<tr style="mso-yfti-irow: 2; mso-prop-change: 'Einav Velan' 20200412T1629;">
+<td style="width: 119px;">
+<p><strong>Enrichment Order Tab &nbsp;</strong></p>
+</td>
+<td style="width: 414px;">
+<p>&middot;&nbsp;&nbsp;&nbsp; Defines the order of the Enrichment Functions&nbsp; execution by using the up and down arrows.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp; Only enrichment functions that are directly related to specific LU tables are included in the display.</p>
+</td>
+</tr>
+<tr style="mso-yfti-irow: 3; mso-prop-change: 'Einav Velan' 20200412T1629;">
+<td style="width: 119px;">
+<p><strong>DB Objects Tab</strong></p>
+</td>
+<td style="width: 414px;">
+<p>&middot;&nbsp;&nbsp;&nbsp; Displays the list of objects in the source database according to the DB Interface selected in the DB Connection &nbsp;field.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp; DB objects can be refreshed by clicking the Refresh icon adjacent to the DB Connection dropdown list.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp; Dragging an object to a diagram creates a new table in the schema. &nbsp;</p>
+</td>
+</tr>
+<tr style="mso-yfti-irow: 4; mso-prop-change: 'Einav Velan' 20200412T1629;">
+<td style="width: 119px;">
+<p><strong>Objects Tab</strong></p>
+</td>
+<td style="width: 414px;">
+<p>&middot;&nbsp;&nbsp;&nbsp; Displays all table objects &nbsp;defined under the LU tree that are not in the diagram.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp; Drag the required table into the Logical Unit diagram area to add it.</p>
+</td>
+</tr>
+<tr style="mso-yfti-irow: 5; mso-yfti-lastrow: yes; mso-prop-change: 'Einav Velan' 20200412T1629;">
+<td style="width: 119px;">
+<p><strong>Diagram Outline Tab</strong></p>
+</td>
+<td style="width: 414px;">
+<p>Displays an overview of the LU structure and enables searching for a subset of tables included in the schema.</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 
 ### Logical Unit (LU) Schema Window Toolbar
