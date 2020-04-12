@@ -69,7 +69,20 @@ See the example in Step 4 below.</ol>
      <ul>MEDIUM MODE PARAMETERS</ul>
    </td>
    <td>
-     <ol>These settings are optional and are only displayed when Medium Mode is checked in the left pane. </ol>
+     <ol colspan="2">These settings are optional and are only displayed when Medium Mode is checked in the left pane. </ol>
+   </td>
+</tr>
+<tr>
+   <td>
+     <ul></ul>
+   </td>
+   <td>
+     <ol>Column Aliases Collections</ol>
+   </td>
+<td>
+     <ol>Define the relationship between fields within different tables. 
+You can drag columns from the tables of the selected DB or edit this field manually. 
+For example:  If you populate the alias using CUSTOMER_ID, CUST_ID, CUST_NO, then Auto Discovery links between these fields even though they have different names.</ol>
    </td>
 </tr>
 <tr>
