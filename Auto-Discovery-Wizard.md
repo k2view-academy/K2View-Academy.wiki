@@ -11,6 +11,7 @@ The first screen displays a list of all DB interfaces defined in a Fabric projec
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_1.png)
 
+
 1. Click the **DB interface** to display its connection string.
 1. To validate the connection settings, click **Test Connection**. 
 1. Click **Next**.
