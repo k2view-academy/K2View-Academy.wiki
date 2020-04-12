@@ -9,7 +9,7 @@ The Auto Discovery Wizard can run in two modes:
 ### STEP 1: Define the DB Interface
 The first screen displays a list of all DB interfaces defined in a Fabric project. You need to select the required DB interface for the Auto Discovery process.
 
-
+![image](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard)
 
 1. Click the **DB interface** to display its connection string.
 1. To validate the connection settings, click **Test Connection**. 
