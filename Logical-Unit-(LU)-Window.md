@@ -112,11 +112,41 @@ The Logical Unit Schema is a work area where you can define the Logical Unit str
 ### Logical Unit (LU) Schema Window Toolbar
 By default, the LU Diagram window displays the following toolbar.
 
-![image](https://user-images.githubusercontent.com/61159307/78511902-02e59480-77a9-11ea-9efc-257ac8dfebea.png)
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_Icons.png)
 
 You can customize your window by adding or deleting toolbars to/from diagram windows.
 
-![image](https://user-images.githubusercontent.com/61159307/78574496-bcd51300-7832-11ea-8d51-45b3e1e3486d.png)
+<table>
+<tbody>
+<tr>
+<td width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_1.png" /></td>
+<td width="557">
+<p>Group SubGraph.</p>
+</td>
+</tr>
+<tr>
+<td width="60">&nbsp;<img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_2.png" alt="" /></td>
+<td width="557">
+<p>Ungroup SubGraph.</p>
+</td>
+</tr>
+<tr>
+<td width="60">&nbsp;<img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_3.png" /></td>
+<td width="557">
+<p>Update Tables from Database.</p>
+<p>When clicked, the LU tables schema is refreshed from the source DB. This action is needed if the schema of the LU tables has been updated in the source DB.</p>
+<p>Note: only current tables are updated. Tables are added or deleted from a LU manually.</p>
+</td>
+</tr>
+<tr>
+<td width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_4.png"</td>
+<td width="557">
+<p>Refresh Items, refreshes items from an implementation into the LU schema.</p>
+</td>
+</tr>
+</tbody>
+</table>
+
 
 [Click for more information about Group and Ungroup SubGraph Objects.](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables)
 
