@@ -45,9 +45,8 @@ Click for more information about Medium Mode Settings.
 <table>
 <tr>
    <td>
-     <ul>
-       <li>first bullet</li>
-       <li>second bullet</li>
+     <ul>Tables Regular Expression Checkbox
+
      </ul>
    </td>
    <td>
