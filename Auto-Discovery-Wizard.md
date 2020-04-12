@@ -45,15 +45,31 @@ Click for more information about Medium Mode Settings.
 <table>
 <tr>
    <td>
-     <ul>Tables Regular Expression Checkbox
-
-     </ul>
+     <ul>TABLES REGULAR EXPRESSION CHECKBOX</ul>
    </td>
    <td>
-     <ol>
-       <li>item 1</li>
-       <li>item 2</li>
-     </ol>
+     <ol>Optional. To limit the number of tables included in the Auto Discovery Wizard, define a subset of the source DB tables to be connected. 
+A subset is defined using a regular expression that matches the names of the tables to be included. By default, it is populated by the schema name of the selected DB. 
+Example 1: if the schema name is CRM_DB, then this field is populated by default by ^CRM_DB\.  
+Example 2: if the regular expression ^CUSTOMER is defined, the Auto Discovery Wizard searches for relationships only within tables whose name begins with CUSTOMER.</ol>
+   </td>
+</tr>
+<tr>
+   <td>
+     <ul>ENABLE BACKWARDS DISCOVERY CHECKBOX</ul>
+   </td>
+   <td>
+     <ol>By default, this checkbox is unchecked. When checked, the tables, identified by Auto Discovery as the parent tables of the selected root table, are added to the LU schema as children tables instead of being filtered out the schema. 
+See the example in Step 4 below.</ol>
+   </td>
+</tr>
+<tr>
+<tr>
+   <td>
+     <ul>MEDIUM MODE PARAMETERS</ul>
+   </td>
+   <td>
+     <ol>These settings are optional and are only displayed when Medium Mode is checked in the left pane. </ol>
    </td>
 </tr>
 <tr>
