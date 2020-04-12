@@ -6,7 +6,7 @@ For example:
 ### Scenario 1-  Customer Services in a Phone Company:
 Most data is related to customer queries, for example about invoices and billing. 
 
-![image](https://user-images.githubusercontent.com/61159307/79056787-82201000-7c62-11ea-8a9c-38d2afb4813a.png)
+![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/scenario_1_customer_lu.png)
 
 * Logical Unit = Customer.
 * Main Object = Customer.
@@ -16,7 +16,7 @@ Most data is related to customer queries, for example about invoices and billing
 ### Scenario 2- Device LU:  
 Services are provided in a phone lab and most data is stored on a device.
 
-![image](https://user-images.githubusercontent.com/61159307/79056729-ee4e4400-7c61-11ea-976c-de55e8df53ee.png)
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/scenario_2_device_lu.png)
 
 
 * Logical Unit = Device.
