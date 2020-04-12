@@ -43,10 +43,10 @@ Click for more information about Medium Mode Settings.
 <table>
 <tbody>
 <tr>
-<td width="160">
+<td width="200">
 <p>Tables Regular Expression Checkbox</p>
 </td>
-<td colspan="2" width="444">
+<td colspan="2" width="700">
 <p>Optional. To limit the number of tables included in the Auto Discovery Wizard, define a subset of the source DB tables to be connected.</p>
 <p>A subset is defined using a regular expression that matches the names of the tables to be included. By default, it is populated by the schema name of the selected DB.</p>
 <p>Example 1: if the schema name is CRM_DB, then this field is populated by default by ^CRM_DB\. &nbsp;</p>
