@@ -40,7 +40,74 @@ Auto Discovery supports the following modes:
 Click for more information about Medium Mode Settings. 
 
 ### Auto Discovery Settings
-
+<table>
+<tbody>
+<tr>
+<td width="160">
+<p>Tables Regular Expression Checkbox</p>
+</td>
+<td colspan="2" width="444">
+<p>Optional. To limit the number of tables included in the Auto Discovery Wizard, define a subset of the source DB tables to be connected.</p>
+<p>A subset is defined using a regular expression that matches the names of the tables to be included. By default, it is populated by the schema name of the selected DB.</p>
+<p>Example 1: if the schema name is CRM_DB, then this field is populated by default by ^CRM_DB\. &nbsp;</p>
+<p>Example 2: if the regular expression ^CUSTOMER is defined, the Auto Discovery Wizard searches for relationships only within tables whose name begins with CUSTOMER.</p>
+</td>
+</tr>
+<tr>
+<td width="160">
+<p>Enable Backwards Discovery Checkbox</p>
+<p>&nbsp;</p>
+</td>
+<td colspan="2" width="444">
+<p>By default, this checkbox is unchecked. When checked, the tables, identified by Auto Discovery as the parent tables of the selected root table, are added to the LU schema as children tables instead of being filtered out the schema.</p>
+<p>See the example in Step 4 below.</p>
+</td>
+</tr>
+<tr>
+<td width="160">
+<p>Medium Mode Parameters</p>
+</td>
+<td colspan="2" width="444">
+<p>These settings are optional and are only displayed when Medium Mode is checked in the left pane.</p>
+</td>
+</tr>
+<tr>
+<td width="160">
+<p>&nbsp;</p>
+</td>
+<td width="123">
+<p>Column Aliases Collections</p>
+</td>
+<td width="321">
+<p>Define the relationship between fields within different tables.</p>
+<p>You can drag columns from the tables of the selected DB or edit this field manually.</p>
+<p>For example:&nbsp; If you populate the alias using CUSTOMER_ID, CUST_ID, CUST_NO, then Auto Discovery links between these fields even though they have different names.</p>
+</td>
+</tr>
+<tr>
+<td width="160">
+<p>&nbsp;</p>
+</td>
+<td width="123">
+<p>Virtual Primary Keys</p>
+</td>
+<td width="321">
+<p>Fields that were not originally defined as primary keys that are recognized and treated as a primary key by the Auto Discovery Wizard in addition to the originally defined primary keys.</p>
+</td>
+</tr>
+<tr>
+<td width="160">
+<p>&nbsp;</p>
+</td>
+<td width="123">
+<p>Primary Keys that are Skipped</p>
+</td>
+<td width="321">
+<p>Primary keys that need to be ignored or skipped by the Auto Discovery Wizard.</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 <table>
 <tr>
@@ -69,7 +136,7 @@ See the example in Step 4 below.</ol>
      <ul>MEDIUM MODE PARAMETERS</ul>
    </td>
    <td>
-     <ol colspan="2">These settings are optional and are only displayed when Medium Mode is checked in the left pane. </ol>
+     <ol colspan="2">These settings are optional and are only displayed when Medium Mode is checked in the left pane.</ol>
    </td>
 </tr>
 <tr>
