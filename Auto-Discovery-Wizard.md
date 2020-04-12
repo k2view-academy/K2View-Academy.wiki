@@ -109,67 +109,6 @@ Click for more information about Medium Mode Settings.
 </tbody>
 </table>
 
-<table>
-<tr>
-   <td>
-     <ul>TABLES REGULAR EXPRESSION CHECKBOX</ul>
-   </td>
-   <td>
-     <ol>Optional. To limit the number of tables included in the Auto Discovery Wizard, define a subset of the source DB tables to be connected. 
-A subset is defined using a regular expression that matches the names of the tables to be included. By default, it is populated by the schema name of the selected DB. 
-Example 1: if the schema name is CRM_DB, then this field is populated by default by ^CRM_DB\.  
-Example 2: if the regular expression ^CUSTOMER is defined, the Auto Discovery Wizard searches for relationships only within tables whose name begins with CUSTOMER.</ol>
-   </td>
-</tr>
-<tr>
-   <td>
-     <ul>ENABLE BACKWARDS DISCOVERY CHECKBOX</ul>
-   </td>
-   <td>
-     <ol>By default, this checkbox is unchecked. When checked, the tables, identified by Auto Discovery as the parent tables of the selected root table, are added to the LU schema as children tables instead of being filtered out the schema. 
-See the example in Step 4 below.</ol>
-   </td>
-</tr>
-<tr>
-<tr>
-   <td>
-     <ul>MEDIUM MODE PARAMETERS</ul>
-   </td>
-   <td>
-     <ol colspan="2">These settings are optional and are only displayed when Medium Mode is checked in the left pane.</ol>
-   </td>
-</tr>
-<tr>
-   <td>
-     <ul></ul>
-   </td>
-   <td>
-     <ol>Column Aliases Collections</ol>
-   </td>
-<td>
-     <ol>Define the relationship between fields within different tables. 
-You can drag columns from the tables of the selected DB or edit this field manually. 
-For example:  If you populate the alias using CUSTOMER_ID, CUST_ID, CUST_NO, then Auto Discovery links between these fields even though they have different names.</ol>
-   </td>
-</tr>
-<tr>
-   <td>
-      <img src="https://www.k2view.com/hubfs/K2View_February2020/Image/Logo.png"/>
-   </td>
-   <td>
-      <a href="https://github.com/k2view-academy/K2View-Academy">A link inside a table</a>
-   </td>
-</tr>
-</table>
-
-Tables Regular Expression Checkbox | Optional. To limit the number of tables included in the   Auto Discovery Wizard, define a subset of the source DB tables to be connected.      A subset is defined using a regular expression that   matches the names of the tables to be included. By default, it is populated   by the schema name of the selected DB.    Example 1: if the schema name is CRM_DB, then this   field is populated by default by ^CRM_DB\.     Example 2: if the regular expression ^CUSTOMER is   defined, the Auto Discovery Wizard searches for relationships only within   tables whose name begins with CUSTOMER.
--- | --
-Enable Backwards Discovery Checkbox | By default, this checkbox is unchecked. When checked,   the tables, identified by Auto Discovery as the parent tables of the selected   root table, are added to the LU schema as children tables instead of being filtered   out the schema.    See   the example in Step 4 below.
-Medium Mode Parameters | These settings are optional and are only displayed when   Medium Mode is checked in the left pane.
-  | Column Aliases Collections | Define the relationship between fields within different   tables.    You can drag columns from the tables of the selected DB   or edit this field manually.    For example:  If   you populate the alias using CUSTOMER_ID, CUST_ID, CUST_NO, then Auto   Discovery links between these fields even though they have different names.
-  | Virtual Primary Keys | Fields that were not originally defined as primary keys   that are recognized and treated as a primary key by the Auto Discovery Wizard   in addition to the originally defined primary keys.
-  | Primary Keys that are Skipped | Primary keys that need to be ignored or skipped by the   Auto Discovery Wizard.
-
 
 ### STEP 4: Check the ERD Diagram
 Display the suggested ERD diagram and the selected root table (pink) and related tables. Connections are colored:
