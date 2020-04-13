@@ -2,7 +2,7 @@
   <li>Logical Unit (LU)
     <ul>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview">LU Overview</a></li>
-      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview">Create Logical Unit (LU)</li>
+      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview">Create a Logical Unit (LU)</li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Properties">LU Properties</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Creating-a-New-Logical-Unit-(LU)-Object">Create New LU</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard">Auto Discovery Wizard</a></li>
