@@ -1,4 +1,4 @@
-### How Do I Define a New Logical Unit (LU) Using Auto Discovery? 
+### How Do I Define a New Logical Unit (LU) Using [Auto Discovery Wizard?]( 
 
 1. Go to the **Project Tree**, right click **Logical Units** and then click **New Logical Unit** to display the **Logical Unit** dialog box. 
 2. Complete the **Name** field.
