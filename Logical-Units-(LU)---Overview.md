@@ -51,8 +51,8 @@ When defining an LU, carefully analyze the requirements of the project and the n
     * Types of information required. 
     * Level of the information, like customer, location or device. 
 2. Check that the LU structure will provide the required data. For example:
-    * If the majority of data needed is on a customer level, define the **Customer**as the **Root Entity**. 
-    * If the majority of data needed is about the device, define the **Device**as the **Root Entity**.
+    * If the majority of data needed is on a customer level, define the **Customer** as the **Root Entity**. 
+    * If the majority of data needed is about the device, define the **Device** as the **Root Entity**.
 
 ## Following the Inner Structure of the Source
 When building an LU, consider the logical structure and the main entity of each source. 
