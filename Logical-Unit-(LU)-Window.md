@@ -85,7 +85,7 @@ Click for more information about LU Navigation .
 <p><strong>DB Objects Tab</strong></p>
 </td>
 <td style="width: 414px;">
-<p>&middot;&nbsp;&nbsp;&nbsp; Displays the list of objects in the source database according to the DB Interface selected in the DB Connection &nbsp;field.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp; Displays the list of objects in the source database according to the DB Interface selected in the <a href="https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard#step-1-define-the-db-interface">DB Connection &nbsp;</a> field.</p>
 <p>&middot;&nbsp;&nbsp;&nbsp; DB objects can be refreshed by clicking the Refresh icon adjacent to the DB Connection dropdown list.</p>
 <p>&middot;&nbsp;&nbsp;&nbsp; Dragging an object to a diagram creates a new table in the schema. &nbsp;</p>
 </td>
