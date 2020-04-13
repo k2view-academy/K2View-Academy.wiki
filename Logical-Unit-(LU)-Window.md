@@ -35,6 +35,8 @@ The Logical Unit Schema is a work area where you can define the Logical Unit str
 
 [Click for more information about LU Table Population.](https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations)
 
+Click for more information about LU Navigation .
+
 ### Customer LU Schema Example 
 
 ![image](https://user-images.githubusercontent.com/61159307/79056884-ab8d6b80-7c63-11ea-8170-5c64e03544ed.png)
