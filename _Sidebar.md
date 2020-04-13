@@ -1,9 +1,9 @@
 # <ul>
-  <li>Logical Unit (LU) - Overview and Schema
+  <li>LU Overview
     <ul>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview">LU Overview</a></li>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview">Create LU Overview</a></li>
-      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window">Logical Unit Schema Window</a></li>
+      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window">LU Schema Window</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Properties">LU Properties</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Creating-a-New-Logical-Unit-(LU)-Object">Create New LU</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard">Auto Discovery Wizard</a></li>
@@ -11,13 +11,13 @@
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Defining-the-Root-Table-and-Instances-ID-Column">Set Root Table and Instance ID Column</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Adding-a-Table-to-the-LU-Schema">Add a Table to a Schema</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Deleting-a-Table-from-the-LU-Schema">Delete a Table from a Schema</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-Schema---Adding-or-Deleting-Table-Population">Adding or Deleting Population from LU Schema</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations">Building an LU Hierarchy Linking Table Populations</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-an-LU-Schema---Disable-and-Enable-Population">Disabling and Enabling Populations in the Schema</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-Schema---Adding-or-Deleting-Table-Population">Adding/Deleting Population from LU Schema</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations">LU Hierarchy and Linking Table Populations</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-an-LU-Schema---Disable-and-Enable-Population">Disabling/Enabling Populations in the Schema</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F">Edit Enrichment Order</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">Check Reference Tables</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables">LU Schema Group and Ungroup Tables</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema,-Changing-a-Root-Table">LU Schema Change Root Table</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema-Refresh-Options">LU Schema Refresh LU Options</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables">LU Schema: Group and Ungroup Tables</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema,-Changing-a-Root-Table">LU Schema: Change Root Table</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema-Refresh-Options">LU Schema: Refresh LU Options</a></li>
   </li>
  
