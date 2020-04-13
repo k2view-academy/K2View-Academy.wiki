@@ -73,10 +73,10 @@ Click for more information about LU Navigation .
 </tr>
 <tr style="mso-yfti-irow: 2; mso-prop-change: 'Einav Velan' 20200412T1629;">
 <td style="width: 119px;">
-<p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F">Enrichment Order Tab &nbsp;</p>
+<p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F#what-is-enrichment-order">Enrichment Order Tab &nbsp;</p>
 </td>
 <td style="width: 414px;">
-<p>&middot;&nbsp;&nbsp;&nbsp; Defines the order of the Enrichment Functions&nbsp; execution by using the up and down arrows.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp; Defines the order of the <a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F">Enrichment Functions&nbsp;</a> execution by using the up and down arrows.</p>
 <p>&middot;&nbsp;&nbsp;&nbsp; Only enrichment functions that are directly related to specific LU tables are included in the display.</p>
 </td>
 </tr>
