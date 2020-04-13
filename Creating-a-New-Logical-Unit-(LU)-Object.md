@@ -6,7 +6,7 @@ A new [Logical Unit (LU)](https://github.com/k2view-academy/K2View-Academy/wiki/
 1. Go to **Projects Tree**, right click **Logical Units** and then click **New Logical Unit** to open the **Logical Unit** dialog box. 
 2. Enter the **Name** of the new **Logical Unit**. 
 3. Do either: 
-    * Check **Open LU Auto Discovery** to create the LU using the **Auto Discovery Wizard**. 
+    * Check **Open LU Auto Discovery** to create the LU using the [**Auto Discovery Wizard.**](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard) 
     * Do not check **Open LU Auto Discovery** and manually build the **Logical Unit**. 
 4. Click **OK**.
 
