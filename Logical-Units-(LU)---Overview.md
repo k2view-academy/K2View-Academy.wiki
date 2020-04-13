@@ -1,5 +1,6 @@
 # What is a Logical Unit (LU)?
-Logical Units (LU) are hierarchical presentations of the data related to a defined business entity. Data in an LU can be extracted from different sources. For example, a customer’s data could be derived from CRM, DW, Usage, Billing, Ordering or Collection systems. The data collected from all a customer’s sources is encapsulated into one micro-database so that data can be efficiently accessed.
+Logical Units (LU) are hierarchical presentations of the data related to a defined business entity. 
+Data in an LU can be extracted from different sources. For example, a customer’s data could be derived from CRM, DW, Usage, Billing, Ordering or Collection systems. The data collected from all a customer’s sources is encapsulated into one micro-database so that data can be efficiently accessed.
 In each LU one business entity is defined as the single Main Business Object while the remaining entities are considered as its related Subordinate Entities. 
 
 For example: 
