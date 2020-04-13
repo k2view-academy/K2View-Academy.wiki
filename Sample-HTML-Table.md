@@ -17,7 +17,7 @@
 </tr>
 <tr>
    <td>
-      <img src="https://www.k2view.com/hubfs/K2View_February2020/Image/Logo.png"/>
+      <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_1.png"/>
    </td>
    <td>
       <a href="https://github.com/k2view-academy/K2View-Academy">A link inside a table</a>
