@@ -16,6 +16,6 @@ In the **Input Arguments** of the root table only one field can be defined as **
 
 Click for more information about creating LU tables.
 
-[Click for more information about Adding / Delete a Table to / from an LU Schema.](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Deleting-a-Table-from-the-LU-Schema)
+Click for more information about [Adding](https://github.com/k2view-academy/K2View-Academy/wiki/Adding-a-Table-to-the-LU-Schema) / [Deleting](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Deleting-a-Table-from-the-LU-Schema) a Table to / from an LU Schema.
 
 [Click for more information about building LU Hierarchy and Linking Table Populations.](https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations)
