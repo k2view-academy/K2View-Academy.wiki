@@ -1,7 +1,7 @@
 # <ul>
-  <li>LU Overview
+  <li>Logical Unit (LU)
     <ul>
-      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview">Logical Unit (LU)</a></li>
+      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview">LU Overview</a></li>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview">Create LU Overview</a></li>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window">LU Schema Window</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Properties">LU Properties</a></li>
