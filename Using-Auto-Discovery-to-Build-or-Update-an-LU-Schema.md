@@ -22,6 +22,6 @@ To use the [Auto Discovery Wizard](https://github.com/k2view-academy/K2View-Acad
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.7_Auto_Discovery_Build_or_Update_Schema/1.7_pic_1.png)
 
-3. Run the [**Auto Discovery Wizard**](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard). A new **Grouped SubGraph** of tables is added to the selected column.
+3. Run the [**Auto Discovery Wizard**](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard). A new [**Grouped SubGraph**](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables) of tables is added to the selected column.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.7_Auto_Discovery_Build_or_Update_Schema/1.7_pic_2.png)
