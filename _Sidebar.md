@@ -22,7 +22,7 @@
   </li>
 
 # <ul>
-  <li>What is Fabric?
+  <li>Fabric Overview
     <ul>
-      <li><a href=" https://github.com/k2view-academy/K2View-Academy/wiki/What-is-Fabric%3F">LU Overview</a></li>
+      <li><a href=" https://github.com/k2view-academy/K2View-Academy/wiki/What-is-Fabric%3F">What is Fabric?</a></li>
 
