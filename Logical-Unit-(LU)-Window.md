@@ -68,7 +68,7 @@ Click for more information about LU Navigation .
 <p><strong>References Tab</strong></p>
 </td>
 <td style="width: 414px;">
-<p>Used to configure&nbsp; the Reference Tables that are accessible from this Logical Unit.</p>
+<p>Used to <a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">configure&nbsp;</a> the Reference Tables that are accessible from this Logical Unit.</p>
 </td>
 </tr>
 <tr style="mso-yfti-irow: 2; mso-prop-change: 'Einav Velan' 20200412T1629;">
