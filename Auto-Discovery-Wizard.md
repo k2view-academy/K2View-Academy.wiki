@@ -37,7 +37,7 @@ Auto Discovery supports the following modes:
 * **Fast mode** - the default mode. Follow the connections of the physical foreign keys as defined in the selected database to identify the relationships between the database tables. 
 * **Medium mode** – allows you to be more involved in certain aspects of the process and checks the primary key fields in the tables to search for a link between the tables.  
 
-Click for more information about Medium Mode Settings. 
+More information about Medium Mode Settings can be found in the table below. 
 
 ### Auto Discovery Settings
 <table>
