@@ -57,10 +57,10 @@ Click for more information about LU Navigation .
 <tbody>
 <tr style="mso-yfti-irow: 0; mso-yfti-firstrow: yes; mso-prop-change: 'Einav Velan' 20200412T1629;">
 <td style="width: 119px;">
-<p><strong>Properties Tab&nbsp;</strong></p>
+<p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Properties">Properties Tab&nbsp;</a>
 </td>
 <td style="width: 414px;">
-<p>Contains the properties on a LU level.</p>
+<p>Contains the properties on an LU level.</p>
 </td>
 </tr>
 <tr style="mso-yfti-irow: 1; mso-prop-change: 'Einav Velan' 20200412T1629;">
