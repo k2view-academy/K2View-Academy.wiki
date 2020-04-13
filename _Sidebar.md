@@ -11,8 +11,8 @@
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Defining-the-Root-Table-and-Instances-ID-Column">Set Root Table and Instance ID Column</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Adding-a-Table-to-the-LU-Schema">Add a Table to a Schema</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Deleting-a-Table-from-the-LU-Schema">Delete a Table from a Schema</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-Schema---Adding-or-Deleting-Table-Population">Adding/Deleting Population from LU Schema</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations">LU Hierarchy and Linking Table Populations</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-Schema---Add-or-Delete-Table-Population">Adding/Deleting Population from LU Schema</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Link-Table-Populations">LU Hierarchy and Linking Table Populations</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-an-LU-Schema---Disable-and-Enable-Population">Disabling/Enabling Populations in the Schema</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F">Edit Enrichment Order</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">Check Reference Tables</a></li>
