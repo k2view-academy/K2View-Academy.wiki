@@ -1,19 +1,20 @@
 ## What are Reference Tables?
-Fabric enables creating reference tables which can be used by all Logical Units in the same project.
-A reference table typically contains metadata that is referenced by different instances of a specific LU or by instances from different LU or by web services within the same project. For example, a postal-code table that identifies the postal code of customer addresses in many different applications. 
+Fabric enables creating Reference Tables which can be used by all Logical Units.
+A Reference Table typically contains metadata that is referenced by different LU instances of a specific LU, by instances from a different LU or by Web Services. For example, a postal-code table that identifies the postal code of customer addresses. 
+ 
 
 ## LU Schema - Reference Tab
-The Reference tab displays a list of the reference (common) tables defined in a project. You can check one or several reference tables in the Reference tab to verify they are synchronized when Fabric synchronizes the LU instance.  
+The Reference tab displays a list of the common Reference Tables defined in the project. 
+To ensure that a Reference Table in an LU Schema is always synched, check the Reference Table in the list in the Reference tab. When Fabric synchronizes the LU instance, Fabric searches for the checked Reference tables, checks if they need to be synchronized and then synchronizes them.
 
 Click for more information about Reference Tables.
 
 ## How Do I Edit a Reference Tab? 
-1. Open the **LU Schema Window** and click the **References tab** to display the **reference tables** list. 
-1. Check the **reference table** to create a **Lookup object** in the **reference table** in the **LU population**.
+1. Open the **LU Schema Window** and click the **References tab** to display the **Reference Tables** list. 
+1. Check the **Reference Table** to create a **Lookup Object** in the **Reference Table** in the **LU Population**.
 
 **Notes** 
-* A table must be checked to enable the Lookup option. 
-* A reference table can be accessed using code (for example- function) also when the table is not checked in the References tab. 
+* A Reference Table must be checked to enable creating a  Lookup  for the table. . 
+* A Reference Table can be accessed using code (for example, function) also when the table is not checked in the References tab. 
 * It is recommended to limit the number of checked reference tables in the Reference Tab to avoid a massive sync of the reference tables when synchronizing the LU instance and as a result, slow the sync of the LU instance.
 
-Click for more information about using Lookup Objects in a Table Population.
