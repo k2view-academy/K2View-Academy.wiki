@@ -50,7 +50,8 @@ The Logical Unit Schema window shows the Root Table and hierarchy of the tables 
     * Blue: Integer
 
 To make the structure of the table schema clearer, group or ungroup a list of tables. For example, group all Billing Tables in the Customer LU.
-Click for more information about Grouping An Ungrouping LU Tables .
+
+[Click for more information about Grouping and Ungrouping LU Tables](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables).
 
 ### Logical Unit (LU) Tabs
 
@@ -69,7 +70,7 @@ Click for more information about Grouping An Ungrouping LU Tables .
 <p><strong>References Tab</strong></p>
 </td>
 <td style="width: 414px;">
-<p>Used to <a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">configure&nbsp;</a> the Reference Tables that are accessible from this Logical Unit.</p>
+<p>Used to <a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">configure&nbsp;</a> the Reference Tables that are accessible from this LU.</p>
 </td>
 </tr>
 <tr style="mso-yfti-irow: 2; mso-prop-change: 'Einav Velan' 20200412T1629;">
@@ -77,7 +78,7 @@ Click for more information about Grouping An Ungrouping LU Tables .
 <p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F#what-is-enrichment-order">Enrichment Order Tab &nbsp;</p>
 </td>
 <td style="width: 414px;">
-<p>&middot;&nbsp;&nbsp;&nbsp; Defines the order of the <a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F">Enrichment Functions&nbsp;</a> execution by using the up and down arrows.</p>
+<p>Defines the execution order of enrichment functions  using the up and down arrows. Only enrichment functions that are directly related to specific LU tables are included in the display. </p>
 <p>&middot;&nbsp;&nbsp;&nbsp; Only enrichment functions that are directly related to specific LU tables are included in the display.</p>
 </td>
 </tr>
@@ -96,8 +97,7 @@ Click for more information about Grouping An Ungrouping LU Tables .
 <p><strong>Objects Tab</strong></p>
 </td>
 <td style="width: 414px;">
-<p>&middot;&nbsp;&nbsp;&nbsp; Displays all table objects &nbsp;defined under the LU tree that are not in the diagram.</p>
-<p>&middot;&nbsp;&nbsp;&nbsp; Drag the required table into the Logical Unit diagram area to add it.</p>
+<p>Displays the list of all  LU tables  defined for the LU. Drag the table into the Logical Unit diagram area to add it to the LU Schema.</p>
 </td>
 </tr>
 <tr style="mso-yfti-irow: 5; mso-yfti-lastrow: yes; mso-prop-change: 'Einav Velan' 20200412T1629;">
@@ -112,12 +112,13 @@ Click for more information about Grouping An Ungrouping LU Tables .
 </table>
 
 
+
 ### Logical Unit (LU) Schema Window Toolbar
-By default, the LU Diagram window displays the following toolbar.
+By default, the LU Diagram window displays the following toolbar:
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_Icons.png)
 
-You can customize your window by adding or deleting toolbars to/from diagram windows.
+You can customize your window by adding or deleting toolbars to/from diagram windows:
 
 <table>
 <tbody>
@@ -137,7 +138,7 @@ You can customize your window by adding or deleting toolbars to/from diagram win
 <td width="60">&nbsp;<img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_3.png" /></td>
 <td width="557">
 <p>Update Tables from Database.</p>
-<p>When clicked, the LU tables schema is refreshed from the source DB. This action is needed if the schema of the LU tables has been updated in the source DB.</p>
+<p>When clicked, the LU Tables Schema is refreshed from the source database. This action is needed if the LU Tables Schema has been updated in the source database.</p>
 <p>Note: only current tables are updated. Tables are added or deleted from a LU manually.</p>
 </td>
 </tr>
