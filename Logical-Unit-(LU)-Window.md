@@ -1,10 +1,10 @@
 ### Logical Unit (LU) - Related Objects
+A Fabric project has a tree-like structure known as the Project Tree which displays entities in a hierarchical order. The Project Tree is displayed on the left side of the K2View Fabric Studio window where its Logical Units (LU) are located under the Logical Units branch.
+
 The following objects are located under each [Logical Unit (LU)](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview) in the Project Tree:
 * [Schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-schema)
-* Java - 
-    * Globals
-    * Functions 
-* Resources
+* Java - Globals and Functions
+* Resources, files that can be saved as part of a project. For example, an Excel file
 * Translations
 * Tables
 * Parsers
@@ -14,7 +14,7 @@ The following objects are located under each [Logical Unit (LU)](https://github.
 * IIDFinder 
 
 ### Opening the Logical Unit (LU) Window
-Go to the **Project Tree**, click the **Logical Unit** and then click the **schema** to open the **Logical Unit** window.
+Go to the **Project Tree**, click the **LU Name** and then click the **Schema** to open the **Logical Unit** window.
 
 ### Logical Unit (LU) Window
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_WIndow.png)
@@ -26,30 +26,31 @@ The Logical Unit window has three main sections:
 * [Logical Unit toolbar.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-schema-window-toolbar) 
 
 ### Logical Unit (LU) Schema
-The Logical Unit Schema is a work area where you can define the Logical Unit structure. 
-* A Logical Unit Schema displays a hierarchical representation of all business entities related to a root table.  
-* A Logical Unit contains a root table and a hierarchical structure of the LU tables.
-* Each table can have one or several populations where each population is linked to the parent population of the parent table.
+The Logical Unit Schema is a work area where you can define the logical unit’s structure. 
+* A Logical Unit Schema displays a hierarchical representation of all business entities related to a Root Table. 
+* Each table can have one or several populations where each population is linked to its parent table.
+
 
 [Click for more information about Logical Unit Tables.](https://github.com/k2view-academy/K2View-Academy/wiki/Adding-a-Table-to-the-LU-Schema)
 
 [Click for more information about LU Table Population.](https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations)
 
-Click for more information about LU Navigation .
-
 ### Customer LU Schema Example 
 
-![image](https://user-images.githubusercontent.com/61159307/79056884-ab8d6b80-7c63-11ea-8170-5c64e03544ed.png)
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_LU_Schema_Only.png)
 
-
-
-* The main display shows the hierarchy of the tables included in the Logical Unit and the relationships between them.
+The Logical Unit Schema window shows the Root Table and hierarchy of the tables included in the Logical Unit and the relationships between them:
+* The Root Table of the LU Schema is Customer. 
 * Each table is displayed with all of its fields in a scrollable table.
-* Each field is displayed in a separate line, by name with a small colored icon. The icon color indicates the data type of the field:
+* Each field is displayed in a separate line, by name with a small colored icon. The icon’s color indicates the data type of the field:
+
     * Grey: Blob
     * Red: Text
     * Green: Real
     * Blue: Integer
+
+To make the structure of the table schema clearer, group or ungroup a list of tables. For example, group all Billing Tables in the Customer LU.
+Click for more information about Grouping An Ungrouping LU Tables .
 
 ### Logical Unit (LU) Tabs
 
