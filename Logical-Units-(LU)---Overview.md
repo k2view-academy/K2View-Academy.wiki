@@ -1,12 +1,14 @@
 ## What is a Logical Unit (LU) or Logical Unit Type (LUT)?
 A Logical Unit (LU) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a Digital Entity  (business entity). It is the prototype from which LU Instances (LUI)  are created. 
-1. An LUT is defined and configured in Fabric Studio . These definitions are comprised of three main objects:
+An LUT is defined and configured in Fabric Studio . These definitions are comprised of three main objects:
 1. **LU Table** : The definition of tables that hold the data of a Digital Entity including its columns, PKs, indexes and triggers.
-1. **LU Table Population  (ETL)**: 
- * Getting data into the LU tables from a variety of data sources and keeping it up to date.
- * Different types of data manipulation like enrichment, cleansing, masking, transforming, etc. 
-1. **LU Schema** : The relationship between the LU Tables (similar to foreign keys). An LU Schema  has one LU Table defined as its Root Table that holds the Digital Entity’s unique key.
-Let’s use an example of a Customer 360 implementation for Company ABC:
+
+2. **LU Table Population  (ETL)**: 
+    * Getting data into the LU tables from a variety of data sources and keeping it up to date.
+    * Different types of data manipulation like enrichment, cleansing, masking, transforming, etc. 
+3. **LU Schema** : The relationship between the LU Tables (similar to foreign keys). An LU Schema  has one LU Table defined as its Root Table that holds the Digital Entity’s unique key.
+
+**Let’s use an example of a Customer 360 implementation for Company ABC:**
 * Digital Entity: Customer.
 * Data Sources (applications): CRM, Ordering, Billing and Collection.
 * LU Tables: The tables that will hold the data you want to keep about a customer from the four data sources.
@@ -19,8 +21,8 @@ Let’s use an example of a Customer 360 implementation for Company ABC:
 A Logical Unit Instance is one instance of a Logical Unit Type – it is a single physical database  holding the data of one single Digital Entity in the LUT structure definition.
 Using our example from above (Customer 360):
 * Assume that Company ABC has 35 million customers:
- * LU/LUT = Customer.
- * LUI = one single customer database.
+   * LU/LUT = Customer.
+   * LUI = one single customer database.
 Fabric will hold 35 million instances (LUI) of the Customer LUT. That is, one physical database for each customer.
 
 ## Things to Consider Before Deigning an LU 
@@ -30,9 +32,10 @@ Fabric will hold 35 million instances (LUI) of the Customer LUT. That is, one ph
 
 ## General Recommendations for Designing an LU 
 Digital Entity data is often split between different data sources. In some cases, it is preferable to create one LU that contains all data sources. In other cases, it is more advantageous to split the LUs and create a separate LU for each data sources. 
-Below is a table of pros and cons of each alternative:
 
-<table width="623">
+Below is a table of **pros and cons** of each alternative:
+
+<table width="723">
 <tbody>
 <tr>
 <td width="252">
