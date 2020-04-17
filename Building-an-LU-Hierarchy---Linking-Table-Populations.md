@@ -35,12 +35,12 @@ There are two types of Source Objects for a Table Population object:
 * DB Query
 * Root Function
 
-**DB Query **
+**DB Query**
 * A DB Query Table Population object can be linked to a parent table via its input argument fields. Only input arguments that are defined as True can be linked to parent tables.
 * In the DB query of a Root Table, only one field can be defined as True and is populated by the Instance ID .
 * Other LU Tables can have several fields defined as input arguments. 
 
-**Root Function **
+**Root Function**
 * Each root function must have at least one input parameter.
 * A population can be linked to a parent table via its input parameters based on a root function. 
 * The root function of a Root Table can have only one input parameter and is populated by the Instance ID.
@@ -72,8 +72,8 @@ A link can be added in both directions:
 
 ## How can I Link a Parent Table to a Child Population?
 1. Click the **parent table**.
-1. Connect each **parent field** to the **child population** using one of the following methods:
-  a. Click the **child population** header and drag the **connection line** to the **parent table** and **field**.
+1. Connect each **parent field** to the **child population** using one of the following methods:\
+  a. Click the **child population** header and drag the **connection line** to the **parent table** and **field**.\
   b. Right click, select **Add link to** and then select the **child population** and **field**.
 
 **Note:** Link all input fields of the selected Table Population object to one parent table. A Table Population object cannot be linked to several parent tables.  
