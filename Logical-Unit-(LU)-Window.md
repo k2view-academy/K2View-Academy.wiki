@@ -156,4 +156,4 @@ You can customize your window by adding or deleting toolbars to/from diagram win
 
 Click for more information about Fabric Studio Diagrams Toolbars.
 
-
+[Click for more information about LU Refresh Options.](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema-Refresh-Options)
