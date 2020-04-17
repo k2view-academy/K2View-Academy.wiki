@@ -17,14 +17,14 @@ The first screen displays a list of all DB interfaces defined in a Fabric projec
 1. Click **Next**.
 
 ### STEP 2: Define the Root Table and Field
-In this step you will select a DB Table and field as the Root Table and Instance ID  of the Logical Unit.
+In this step you will select a DB Table and field as the Root Table and [Instance ID](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Defining-the-Root-Table-and-Instances-ID-Column)  of the Logical Unit.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_2.png)
 
 
 1. Go to the **Tables** list and click the **root table** and then click the **Instance ID.**
 1. Optional: In the **File Name Prefix** field, enter a **string prefix** for the LU **table names**. By default, the LU table name receives the name of the original source DB table.
-1. Optional: Uncheck **Add schema name to the generated files**. When checked, the Schema Name is concatenated to the LU Table Name.  
+1. Optional: Uncheck **Add schema name to the generated files**. When checked, the **Schema Name** is concatenated to the **LU Table Name**.  
 1. Click **Next**.
 
 ### STEP 3: Define the Auto Discovery Mode and Settings
@@ -35,9 +35,8 @@ This screen allows you to select the Auto Discovery mode (auto discovery type) a
 ## Auto Discovery Mode (Type):  
 Auto Discovery supports the following modes:
 * **Fast mode** - the default mode. Follow the connections of the physical foreign keys as defined in the selected database to identify the relationships between the database tables. 
-* **Medium mode** – allows you to be more involved in certain aspects of the process and checks the primary key fields in the tables to search for a link between the tables.  
+* **Medium mode** – allows you to be more involved in certain aspects of the process and checks the primary key fields in the tables to search for a link between the tables. See the list of parameters for Medium Mode in the table below. 
 
-More information about Medium Mode Settings can be found in the table below. 
 
 ### Auto Discovery Settings
 <table>
@@ -59,7 +58,7 @@ More information about Medium Mode Settings can be found in the table below.
 <p>&nbsp;</p>
 </td>
 <td colspan="2" width="444">
-<p>By default, this checkbox is unchecked. When checked, the tables, identified by Auto Discovery as the parent tables of the selected root table, are added to the LU schema as children tables instead of being filtered out the schema.</p>
+<p>By default, this checkbox is unchecked. When checked, tables identified by Auto Discovery as the parent tables of the selected Root Table are added to the LU schema as child tables and are not filtered out of the schema.</p>
 <p>See the example in Step 4 below.</p>
 </td>
 </tr>
@@ -68,7 +67,7 @@ More information about Medium Mode Settings can be found in the table below.
 <p>Medium Mode Parameters</p>
 </td>
 <td colspan="2" width="444">
-<p>These settings are optional and are only displayed when Medium Mode is checked in the left pane.</p>
+<p>These optional settings are only displayed when Medium Mode is checked in the left pane.</p>
 </td>
 </tr>
 <tr>
@@ -81,7 +80,7 @@ More information about Medium Mode Settings can be found in the table below.
 <td width="321">
 <p>Define the relationship between fields within different tables.</p>
 <p>You can drag columns from the tables of the selected DB or edit this field manually.</p>
-<p>For example:&nbsp; If you populate the alias using CUSTOMER_ID, CUST_ID, CUST_NO, then Auto Discovery links between these fields even though they have different names.</p>
+<p>For example:  to populate the alias using CUSTOMER_ID, CUST_ID, CUST_NO, Auto Discovery links between these fields even though they have different names.</p>
 </td>
 </tr>
 <tr>
@@ -92,7 +91,7 @@ More information about Medium Mode Settings can be found in the table below.
 <p>Virtual Primary Keys</p>
 </td>
 <td width="321">
-<p>Fields that were not originally defined as primary keys that are recognized and treated as a primary key by the Auto Discovery Wizard in addition to the originally defined primary keys.</p>
+<p>Fields that are not defined as the  primary key that are recognized and treated as a primary key by the Auto Discovery Wizard, in addition to the original Primary Key.</p>
 </td>
 </tr>
 <tr>
@@ -111,17 +110,22 @@ More information about Medium Mode Settings can be found in the table below.
 
 
 ### STEP 4: Check the ERD Diagram
-Display the suggested ERD diagram and the selected root table (pink) and related tables. Connections are colored:
+Display the suggested **ERD diagram** and the selected **Root Table** (pink) and related tables. 
+
+Connections are colored:
 * Foreign key connection = blue.
 * Primary key connection = green.
 * Virtual key connection = olive.
-If the selected root table is not defined as the root of the identified ERD, consider changing the selected root table or check the Enable Backwards Discovery checkbox. If not, the created LU includes only the selected root table and its subordinate table. 
+
+If the selected Root Table is not defined as the root of the identified ERD, consider changing the selected Root Table or check the Enable Backwards Discovery checkbox. If not, the created LU includes only the selected Root Table and its subordinate table. 
 
 **For Example** 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_4.1.png)
 
-The selected root table is CRM_DB.ACTIVITY. However, the Auto Discovery Wizard identifies the CRM_DB.CUSTOMER as the main (root) table of the CRM_DB. 
-When saving the CRM_DB.ACTIVITY table as a root table:
+The selected Root Table is CRM_DB.ACTIVITY. However, the Auto Discovery Wizard identifies the CRM_DB.CUSTOMER table as the Root Table of the CRM_DB. 
+
+ 
+When saving the CRM_DB.ACTIVITY table as a Root Table:
 1. **If Enable Backwards Discovery** is unchecked (default), then Auto Discovery creates the following LU and filters out the remaining tables of the ERD diagram.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_4.2.png)
