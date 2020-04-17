@@ -1,75 +1,126 @@
-# What is a Logical Unit (LU)?
-Logical Units (LUs) are hierarchical presentations of the data related to a defined business entity. \
-Data in an LU can be extracted from different sources. For example, a customer’s data could be derived from CRM, DW, Usage, Billing, Ordering or Collection systems. \
-The data collected from all a customer’s sources is encapsulated into one micro-database so that data can be efficiently accessed.
-In each LU one business entity is defined as the single Main Business Object while the remaining entities are considered as its related Subordinate Entities. 
+## What is a Logical Unit (LU) or Logical Unit Type (LUT)?
+A Logical Unit (LU) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a Digital Entity  (business entity). It is the prototype from which LU Instances (LUI)  are created. 
+1. An LUT is defined and configured in Fabric Studio . These definitions are comprised of three main objects:
+1. **LU Table** : The definition of tables that hold the data of a Digital Entity including its columns, PKs, indexes and triggers.
+1. **LU Table Population  (ETL)**: 
+ * Getting data into the LU tables from a variety of data sources and keeping it up to date.
+ * Different types of data manipulation like enrichment, cleansing, masking, transforming, etc. 
+1. **LU Schema** : The relationship between the LU Tables (similar to foreign keys). An LU Schema  has one LU Table defined as its Root Table that holds the Digital Entity’s unique key.
+Let’s use an example of a Customer 360 implementation for Company ABC:
+* Digital Entity: Customer.
+* Data Sources (applications): CRM, Ordering, Billing and Collection.
+* LU Tables: The tables that will hold the data you want to keep about a customer from the four data sources.
+* LU Table Population: The set of definitions to extract, transform, cleans, aggregate, validate   etc. data from the four data sources into the LU Tables.
+* LU Schema: The definition of the Root Table and the relationship between all LU Tables.
 
-For example: 
-### Scenario 1-  Customer Services in a Phone Company:
-Most data is related to customer queries, for example about invoices and billing. 
+![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/Customer_LU_Example.png)
 
-![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/scenario_1_customer_lu.png)
+## What is a Logical Unit Instance (LUI)?
+A Logical Unit Instance is one instance of a Logical Unit Type – it is a single physical database  holding the data of one single Digital Entity in the LUT structure definition.
+Using our example from above (Customer 360):
+* Assume that Company ABC has 35 million customers:
+ * LU/LUT = Customer.
+ * LUI = one single customer database.
+Fabric will hold 35 million instances (LUI) of the Customer LUT. That is, one physical database for each customer.
 
-* Logical Unit = Customer.
-* Main Object = Customer.
-* Subordinate Entity 1 = Subscriber holding data related to Offers and Devices.
-* Subordinate Entity 2 = Account holding data related to Invoices and Payments. 
+## Things to Consider Before Deigning an LU 
+* Every Fabric project starts by defining its LUs.
+* Analyze the business requirements and understand how the consuming application will use the data. Use this information to define the different Digital Entities to implement. 
+* Build an LU for each Digital Entity.
 
-### Scenario 2- Device LU:  
-Services are provided in a phone lab and most data is stored on a device.
+## General Recommendations for Designing an LU 
+Digital Entity data is often split between different data sources. In some cases, it is preferable to create one LU that contains all data sources. In other cases, it is more advantageous to split the LUs and create a separate LU for each data sources. 
+Below is a table of pros and cons of each alternative:
 
-![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/scenario_2_device_lu.png)
-
-
-* Logical Unit = Device.
-* Main Object = Device.
-* Subordinate Entity 1 = Subscriber holding data related to Account and Customer. 
-* Subordinate Entity 2 = Offer holding data related to Invoices and Payments.
-
-[Click to learn how to Define a Logical Unit.](https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview)
-
-
-## What are Logical Unit Types (LUT) and Logical Unit Instances (LUI)?
-* An LUT specifies the type of LU representing business-oriented data like Customer, Product or Patient. An LUT is defined and configured in Fabric Studio.
-* An LUI is an instance of an LUT like Customer 123, Product N23RX or Patient 2344433456. Each LUI is stored in a separate SQLite file micro-database.
-* LU data is accessed at an LU instance level. The SQL statements executed on the LU tables return the data of the instance in the scope of the Fabric session. Therefore, the Get instance command must be executed before executing SQL statements on the LU.
-
-[Click for more information about LU Schema window.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window)
-
-Click for more information about the Get Instance Command.
-
-Click for more information about the Storage and Management of LU Instances.
-
-## What Should I Know Before Building an LU?
-When defining an LU, carefully analyze the requirements of the project and the number of LU needed for each business entity. 
-* Define the business need and the level of data that is exposed. 
-* Analyze the main business entity of the source.
-
-## Business Needs and the Level of Data Exposed
-1. Learn about the project requirements. For example:
-    * Most common data retrieval scenarios.
-    * Types of information required. 
-    * Level of the information, like customer, location or device. 
-2. Check that the LU structure will provide the required data. For example:
-    * If the majority of data needed is on a customer level, define the **Customer** as the **Root Entity**. 
-    * If the majority of data needed is about the device, define the **Device** as the **Root Entity**.
-
-## Following the Inner Structure of the Source
-When building an LU, consider the logical structure and the main entity of each source. 
-For example: if the main entity of the **Ordering DB** is the **Order ID**, select the **Order**as the **Main Business Entity** when building an LU above the Ordering DB.  
-
- 
-## General Recommendations for Designing a Logical Unit (LU)  
-1.	Define the LU to be as small as possible to enable more efficiency during: 
-    * Maintenance of LU holding multiple tables.
-    * Data synchronization of tables when updating data. 
-    * Tuning the migration process - working on small LU simultaneously in comparison to large LU. 
-2.	Build a separate LU for each source and get the data from several LU types if needed.
-3.	Incorporate several source systems into one LU, for example in the following scenarios:
-    * Small amount of data per instance in each source system. 
-    * API extracting data from Fabric need data from multiple sources. 
-    * When implementing a real-time action based on an event like a Golden Gate update, and the action depends on multiple data systems.
-
-
-
-
+<table width="623">
+<tbody>
+<tr>
+<td width="252">
+<p><strong>Item</strong></p>
+</td>
+<td width="135">
+<p><strong>LU per Digital Entity</strong></p>
+</td>
+<td width="236">
+<p><strong>LU per Digital Entity and data source</strong></p>
+</td>
+</tr>
+<tr>
+<td width="252">
+<p>Ease of writing APIs</p>
+</td>
+<td width="135">
+<p>+</p>
+</td>
+<td width="236">
+<p>-</p>
+</td>
+</tr>
+<tr>
+<td width="252">
+<p>Replacing a data source</p>
+</td>
+<td width="135">
+<p>-</p>
+</td>
+<td width="236">
+<p>+</p>
+</td>
+</tr>
+<tr>
+<td width="252">
+<p>Small amount of data in LU</p>
+</td>
+<td width="135">
+<p>-</p>
+</td>
+<td width="236">
+<p>+</p>
+</td>
+</tr>
+<tr>
+<td width="252">
+<p>Maintenance, handling a less complex schema and internal relationships</p>
+</td>
+<td width="135">
+<p>-</p>
+</td>
+<td width="236">
+<p>+</p>
+</td>
+</tr>
+<tr>
+<td width="252">
+<p>Implementing a real-time action based on an event like a Golden Gate update, when the action depends on multiple data systems</p>
+</td>
+<td width="135">
+<p>+</p>
+</td>
+<td width="236">
+<p>-</p>
+</td>
+</tr>
+<tr>
+<td width="252">
+<p>Performance of real-time updates</p>
+</td>
+<td width="135">
+<p>-</p>
+</td>
+<td width="236">
+<p>+</p>
+</td>
+</tr>
+<tr>
+<td width="252">
+<p>Tuning the migration process</p>
+</td>
+<td width="135">
+<p>-</p>
+</td>
+<td width="236">
+<p>+</p>
+</td>
+</tr>
+</tbody>
+</table>
