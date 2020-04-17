@@ -12,13 +12,12 @@ The first screen displays a list of all DB interfaces defined in a Fabric projec
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_1.png)
 
-
 1. Click the **DB interface** to display its connection string.
 1. To validate the connection settings, click **Test Connection**. 
 1. Click **Next**.
 
 ### STEP 2: Define the Root Table and Field
-In this step you will select a table and field as the root of the new DB interface and its primary key whereby the root is populated with information about the Logical Unit’s root table and the Instance ID of the LU.
+In this step you will select a DB Table and field as the Root Table and Instance ID  of the Logical Unit.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_2.png)
 
