@@ -1,39 +1,51 @@
 ## Table Population Links Overview
-* The LU Schema structure displays a hierarchical representation of the data related to the root table. 
-* Each table population must be linked to a parent table via its input arguments (input fields).  
-* An LU table can be added to an LU schema without a population whereby the table is not populated by the sync of the instance, but is populated in a separate transaction. 
-* A table can have several populations and each population of the table can have a different connection to a different parent table. 
-* Each population must be linked to the same parent table. A link can be based on several fields which are all linked to **the same** parent table.
-* The data in each table population is fetched from the source system based on the parent columns connected to each table’s Population object.
-
-Click for more information about Table Population.
-
-Click for more information about Fabric as a System of Records.
+An LU Schema structure displays a hierarchical representation of the data related to the Root Table. Parent-child links in LU Tables are created via their Table Population objects :
+* Each LU Table can have one or several Table Population objects and each Table Population object, except the Table Population object of the Root LU Table, must be linked to a parent table via its input arguments (input columns). 
+* Each Table Population object can be linked to a different parent LU Table.
 
 **For example:** an ADDRESS LU table is populated by two populations: 
-* Population 1, populates the customer’s billing address. It is linked to the CUSTOMER table and selects source address records using the customer_id setting connected to this population.
+* Population 1, populates the customer’s billing address. It is linked to the CUSTOMER table and selects source address records that belong to the CUSTOMER_ID.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Population_Link_Address_to_Customer.png)
 
-* Population 2,  populates the the installation address of each subscription. It is linked to the SUBSCRIBER table and selects the source address records via the subscriber_id setting connected to this population.
+* Population 2,  populates the the installation address of each subscription. It is linked to the SUBSCRIBER table and selects the source address records that belong to the SUSBCRIBER_ID.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Population_Link_Address_to_Subscriber.png)
 
-## What are the Table Population's input Arguments?
-There are two types of population objects:
-* DB query
-* Root function
+A link from a Table Population object to a parent LU Table can be based on several columns where all columns must be linked to the **same parent LU Table**.
 
-**Root Function**
+**Example 1: **
+The INVOICE Table Population object can be linked to the BALANCE LU Table by two columns: SUBSCRIBER_ID and BALANCE. This is a valid link.
+
+![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Population_Link_Address_to_Subscriber.png)
+
+**Example 2: **
+Linking the INVOICE Table Population object to two different LU Tables - BALANCE and SUBSCRIBER is invalid.
+
+![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Invalid_link_by_2_fields.png)
+
+The DB Query  population filters the selected data based on the link to the parent LU Table. For example, the parent table of ADDRESS is CUSTOMER. The ADDRESS DB Query selects the ADDRESS records that belong to the CUSTOMER_ID of each LU Instance.
+Note: An LU Table can be added to an LU Schema without a Table Population object. This table is not populated by the sync of the instance, but can be populated by a separate transaction .
+
+
+## What are the Table Population's input Arguments?
+Input Arguments are a property of the Source Object  of a Table Population object.
+
+There are two types of Source Objects for a Table Population object:
+* DB Query
+* Root Function
+
+**DB Query **
+* A DB Query Table Population object can be linked to a parent table via its input argument fields. Only input arguments that are defined as True can be linked to parent tables.
+* In the DB query of a Root Table, only one field can be defined as True and is populated by the Instance ID .
+* Other LU Tables can have several fields defined as input arguments. 
+
+**Root Function **
 * Each root function must have at least one input parameter.
 * A population can be linked to a parent table via its input parameters based on a root function. 
-* The root function of a root LU table can have only one input parameter and is populated by the Instance ID.
+* The root function of a Root Table can have only one input parameter and is populated by the Instance ID.
+Click for more information about Table Population Types .
 
-**DB Query**
-* A DB query population can be linked by an object to a parent table via its input argument fields. Only input arguments that are defined as True can be linked to parent tables.
-* In the DB query of a root table only one field can be defined as True in the input DB query which is populated by the instance ID.
-* Other LU tables can have several fields defined as input arguments. 
-Click for more information about Table Population Types.
 
 ## How Do I Edit the Input Arguments In a DB Query?
 When creating a DB query, by default all input fields are set to True.  To edit an input argument, do the following: 
