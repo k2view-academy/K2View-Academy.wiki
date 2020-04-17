@@ -38,10 +38,10 @@ Below is a table of **pros and cons** of each alternative:
 <table width="800">
 <tbody>
 <tr>
-<td width="252">
+<td width="300">
 <p><strong>Item</strong></p>
 </td>
-<td width="300">
+<td width="250">
 <p><strong>LU per Digital Entity</strong></p>
 </td>
 <td width="250">
@@ -49,10 +49,10 @@ Below is a table of **pros and cons** of each alternative:
 </td>
 </tr>
 <tr>
-<td width="250">
+<td width="300">
 <p>Ease of writing APIs</p>
 </td>
-<td width="135">
+<td width="250">
 <p>+</p>
 </td>
 <td width="250">
@@ -60,10 +60,10 @@ Below is a table of **pros and cons** of each alternative:
 </td>
 </tr>
 <tr>
-<td width="250">
+<td width="300">
 <p>Replacing a data source</p>
 </td>
-<td width="300">
+<td width="250">
 <p>-</p>
 </td>
 <td width="250">
@@ -71,7 +71,7 @@ Below is a table of **pros and cons** of each alternative:
 </td>
 </tr>
 <tr>
-<td width="250">
+<td width="300">
 <p>Small amount of data in LU</p>
 </td>300
 <td width="">
