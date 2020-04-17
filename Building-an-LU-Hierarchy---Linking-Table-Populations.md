@@ -28,7 +28,7 @@ The DB Query  population filters the selected data based on the link to the pare
 Note: An LU Table can be added to an LU Schema without a Table Population object. This table is not populated by the sync of the instance, but can be populated by a separate transaction.
 
 
-## What are the Table Population's input Arguments?
+## What are the Table Population's Input Arguments?
 Input Arguments are a property of the Source Object  of a Table Population object.
 
 There are two types of Source Objects for a Table Population object:
