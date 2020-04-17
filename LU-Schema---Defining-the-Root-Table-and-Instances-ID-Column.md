@@ -16,5 +16,5 @@ If you are not using the Auto Discovery Wizard, do the following:
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.8_Set_Root_Table_and_Instance_ID/LU_Table_Instance_PK_Column.png)
 
-Note that only one column can be defined as **True** in the **Input Arguments**  of the Root Table. This field is populated by the **Instance ID**. 
+Note that only one column can be defined as **True** in the [**Input Arguments**](https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations)  of the Root Table. This field is populated by the **Instance ID**. 
 
