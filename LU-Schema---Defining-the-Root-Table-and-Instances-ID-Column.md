@@ -6,7 +6,7 @@ When creating a Logical Unit using the [Auto Discovery Wizard](https://github.co
 If you are not using the Auto Discovery Wizard, do the following:
 
 1. Go to the **Project Tree**, select the **Logical Unit** and double click the **Schema** to open the **Logical Unit** screen.
-2. Create the **LU table** and add it to the [**LU schema**].
+2. Create the **LU table** and add it to the [**LU schema**](https://github.com/k2view-academy/K2View-Academy/wiki/Adding-a-Table-to-the-LU-Schema).
 3. Go to the **LU Table**, right click the **table header** and then click **Set as: Root:**
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.8_Set_Root_Table_and_Instance_ID/LU_Schema_Set_Root_Table.png)
