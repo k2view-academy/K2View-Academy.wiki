@@ -1,5 +1,5 @@
 ## How Do I Delete a Table from an LU Schema?
-To remove a table from the LU schema, open the **LU Schema window** , click the **Table**, press the **Delete** key and save the changes.
+To remove a table from the LU schema, open the [**LU Schema window**](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window) , click the **Table**, press the **Delete** key and save the changes.
 
 **Notes:**
 * Removing a table from an LU Schema does not delete it from the **Tables** branch under the LU in the Project Tree.
