@@ -35,93 +35,93 @@ Digital Entity data is often split between different data sources. In some cases
 
 Below is a table of **pros and cons** of each alternative:
 
-<table width="723">
+<table width="800">
 <tbody>
 <tr>
 <td width="252">
 <p><strong>Item</strong></p>
 </td>
-<td width="135">
+<td width="300">
 <p><strong>LU per Digital Entity</strong></p>
 </td>
-<td width="236">
+<td width="250">
 <p><strong>LU per Digital Entity and data source</strong></p>
 </td>
 </tr>
 <tr>
-<td width="252">
+<td width="250">
 <p>Ease of writing APIs</p>
 </td>
 <td width="135">
 <p>+</p>
 </td>
-<td width="236">
+<td width="250">
 <p>-</p>
 </td>
 </tr>
 <tr>
-<td width="252">
+<td width="250">
 <p>Replacing a data source</p>
 </td>
-<td width="135">
+<td width="300">
 <p>-</p>
 </td>
-<td width="236">
+<td width="250">
 <p>+</p>
 </td>
 </tr>
 <tr>
-<td width="252">
+<td width="250">
 <p>Small amount of data in LU</p>
-</td>
-<td width="135">
+</td>300
+<td width="">
 <p>-</p>
 </td>
-<td width="236">
+<td width="250">
 <p>+</p>
 </td>
 </tr>
 <tr>
-<td width="252">
+<td width="250">
 <p>Maintenance, handling a less complex schema and internal relationships</p>
 </td>
-<td width="135">
+<td width="300">
 <p>-</p>
 </td>
-<td width="236">
+<td width="250">
 <p>+</p>
 </td>
 </tr>
 <tr>
-<td width="252">
+<td width="250">
 <p>Implementing a real-time action based on an event like a Golden Gate update, when the action depends on multiple data systems</p>
 </td>
-<td width="135">
+<td width="300">
 <p>+</p>
 </td>
-<td width="236">
+<td width="250">
 <p>-</p>
 </td>
 </tr>
 <tr>
-<td width="252">
+<td width="250">
 <p>Performance of real-time updates</p>
 </td>
-<td width="135">
+<td width="300">
 <p>-</p>
 </td>
-<td width="236">
+<td width="250">
 <p>+</p>
 </td>
 </tr>
 <tr>
-<td width="252">
+<td width="250">
 <p>Tuning the migration process</p>
 </td>
-<td width="135">
+<td width="300">
 <p>-</p>
 </td>
-<td width="236">
+<td width="250">
 <p>+</p>
 </td>
 </tr>
