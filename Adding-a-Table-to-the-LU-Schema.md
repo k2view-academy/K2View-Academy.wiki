@@ -1,13 +1,16 @@
-A table is a basic building block in a Logical Unit.
-To add a table to an LU schema, do either: 
+An LU Table  is a basic building block in a Logical Unit (LU).
+
+To add a table to an LU Schema, do either: 
+
 1. Use the [Auto Discovery Wizard](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard) to create or edit an LU whereby the tables and their populations are automatically created and added to the LU schema.
-2. Drag the table into the LU Schema window:\
+2. Drag a **DB Table** into the **LU Schema** window:\
    a. Go to the DB Objects tab of the [LU Schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window). \
-   b. Click DB Connection and then click the DB interface.\
-   c. Click the tables and then drag them into the LU Schema. You can drag several tables.\
+   b. Click **DB Connection** and then click the **DB interface**.\
+   c. Click the **Tables** and then drag them into the **LU Schema**. You can drag several tables.\
    d. Check either: 
-    * Create Table Based DB Query.
-    * Create Table Based Root Function.
+    * **Create Table Based DB Query.**
+    * **Create Table Based Root Function.**
+
 The selected tables are automatically created with the selected type of population and added to the LU schema.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.9_Add_a_table_to_lu_schema/1.9_Add_a_table_to_lu_schema.png)
