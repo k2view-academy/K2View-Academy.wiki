@@ -6,7 +6,7 @@ A Table Population object holds the transformation and mapping rules of the data
 1. Link the new **population** to its **parent**.
 1. Optional: edit the execution order of the new population if needed.
 
-[Click for more information about Table Population.](https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations)
+Click for more information about Table Population.
 
 [Click for more information about Linking Table Populations to a Parent Population.](https://github.com/k2view-academy/K2View-Academy/wiki/Edit-Schema---Adding-or-Deleting-Table-Population)
 
