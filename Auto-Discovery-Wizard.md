@@ -1,5 +1,6 @@
 ## Auto Discovery Wizard Overview 
 The Fabric Studio Auto Discovery Wizard enables you to automatically generate (or edit) a new LU DB schema based on predefined database constraints like a Primary Key or a Foreign Key. 
+
 The Auto Discovery Wizard can run in two modes:
 * Fast, the Auto Discovery Wizard generates a new Logical Unit schema based on Foreign Keys only.
 * Medium, the Auto Discovery Wizard generates a new Logical Unit schema based on Primary Keys, Foreign Keys and Virtual Primary Keys. This mode allows you to be more involved in certain aspects of the process. 
@@ -7,7 +8,7 @@ The Auto Discovery Wizard can run in two modes:
 ## How Do I Use the Auto Discovery Wizard?
 
 ### STEP 1: Define the DB Interface
-The first screen displays a list of all DB interfaces defined in a Fabric project. You need to select the required DB interface for the Auto Discovery process.
+The first screen displays a list of all DB interfaces defined in a Fabric project. You need to select the DB interface for the Auto Discovery process.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.6_Auto_Discovery_Wizard/1.6_auto_discovery_step_1.png)
 
