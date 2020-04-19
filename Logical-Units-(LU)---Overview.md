@@ -73,8 +73,8 @@ Below is a table of **pros and cons** of each alternative:
 <tr>
 <td width="300">
 <p>Small amount of data in LU</p>
-</td>300
-<td width="">
+</td>
+<td width="300">
 <p>-</p>
 </td>
 <td width="250">
