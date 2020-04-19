@@ -7,4 +7,4 @@ Creating a Logical Unit involves several steps. The following is an overview of 
 
 You can also duplicate an LU in your project and save it as a new LU:
 1. Right click the **Logical Unit** and select **Duplicate Logical Unit**.
-1. Enter a name for the new (duplicated) **Logical Unit** in the **Name **field.  
+1. Enter a name for the new (duplicated) **Logical Unit** in the **Name** field.  
