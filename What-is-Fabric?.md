@@ -31,8 +31,8 @@ Note that Fabric is a less appropriate solution for storing and managing data th
 
 ### Getting Started
 **Learn About Main Fabric Platform Modules:**
-•	Fabric Architecture.  
-•	[Logical Units.]("https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview")
-•	Interfaces.
-•	Web Services.
-•	Reference Tables.
+* Fabric Architecture.  
+* [Logical Units.]("https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview")
+* Interfaces.
+* Web Services.
+* Reference Tables.
