@@ -129,7 +129,7 @@ You can customize your window by adding or deleting toolbars to/from diagram win
 </td>
 </tr>
 <tr>
-<td width="60">&nbsp;<img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_1.png" alt="" /></td>
+<td width="60">&nbsp;<img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_2.png" alt="" /></td>
 <td width="557">
 <p>Ungroup SubGraph.</p>
 </td>
