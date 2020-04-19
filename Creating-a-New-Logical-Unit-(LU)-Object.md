@@ -12,7 +12,6 @@ A new [Logical Unit (LU)](https://github.com/k2view-academy/K2View-Academy/wiki/
 
 [Click for more information about the LU Creation Steps.](https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview)
 
-[Click for more information about the Auto Discovery Wizard.](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard)
 
 ### How Do I Duplicate a Logical Unit (LU)?
 1. Go to the **Project Tree**, right click the **Logical Unit** to open the **Logical Unit** dialog box. 
