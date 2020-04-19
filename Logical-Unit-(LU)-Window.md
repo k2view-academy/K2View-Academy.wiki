@@ -67,10 +67,10 @@ To make the structure of the table schema clearer, group or ungroup a list of ta
 </tr>
 <tr style="mso-yfti-irow: 1; mso-prop-change: 'Einav Velan' 20200412T1629;">
 <td style="width: 119px;">
-<p><strong><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">References Tab<;</a>/strong></p>
+<p><strong><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">References Tab<;</a></p>
 </td>
 <td style="width: 414px;">
-<p>Used to <a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">configure&nbsp;</a> the Reference Tables that are accessible from this LU.</p>
+<p>Used to configure the Reference Tables that are accessible from this LU.</p>
 </td>
 </tr>
 <tr style="mso-yfti-irow: 2; mso-prop-change: 'Einav Velan' 20200412T1629;">
