@@ -9,7 +9,7 @@ An LUT is defined and configured in Fabric Studio . These definitions are compri
 3. [**LU Schema**](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window) : The relationship between the LU Tables (similar to foreign keys). An LU Schema  has one LU Table defined as its Root Table that holds the Digital Entity’s unique key.
 
 **Let’s use an example of a Customer 360 implementation for Company ABC:**
-* Digital Entity: Customer.
+* **Digital Entity: Customer**.
 * Data Sources (applications): CRM, Ordering, Billing and Collection.
 * LU Tables: The tables that will hold the data you want to keep about a customer from the four data sources.
 * LU Table Population: The set of definitions to extract, transform, cleans, aggregate, validate   etc. data from the four data sources into the LU Tables.
