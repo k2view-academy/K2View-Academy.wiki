@@ -123,7 +123,7 @@ You can customize your window by adding or deleting toolbars to/from diagram win
 <table>
 <tbody>
 <tr>
-<td width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_1.png" /></td>
+<td width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_1.png" alt="" /></td>
 <td width="557">
 <p>Group SubGraph.</p>
 </td>
@@ -135,7 +135,7 @@ You can customize your window by adding or deleting toolbars to/from diagram win
 </td>
 </tr>
 <tr>
-<td width="60">&nbsp;<img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_3.png" /></td>
+<td width="60">&nbsp;<img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_3.png" alt="" /></td>
 <td width="557">
 <p>Update Tables from Database.</p>
 <p>When clicked, the LU Tables Schema is refreshed from the source database. This action is needed if the LU Tables Schema has been updated in the source database.</p>
@@ -143,7 +143,7 @@ You can customize your window by adding or deleting toolbars to/from diagram win
 </td>
 </tr>
 <tr>
-<td width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_4.png"</td>
+<td width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.3_Logical_Unit_Schema_Window/1.3_logical_unit_schema_window_table_icon_4.png" alt="" </td>
 <td width="557">
 <p>Refresh Items, refreshes items from an implementation into the LU schema.</p>
 </td>
