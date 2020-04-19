@@ -44,7 +44,7 @@ Auto Discovery supports the following modes:
 <tbody>
 <tr>
 <td width="160">
-<p>**Tables Regular Expression Checkbox**</p>
+<p><b>Tables Regular Expression Checkbox<b></p>
 </td>
 <td colspan="2" width="800">
 <p>Optional. To limit the number of tables included in the Auto Discovery Wizard, define a subset of the source DB tables to be connected.</p>
