@@ -14,7 +14,7 @@
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-Schema---Adding-or-Deleting-Table-Population">Add/Delete Population from LU Schema</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Building-an-LU-Hierarchy---Linking-Table-Populations">LU Hierarchy and Linking Table Populations</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-an-LU-Schema---Disable-and-Enable-Population">Disable/Enable Populations in the Schema</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F">Edit Enrichment Order</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Edit-Enrichment-Order">Edit Enrichment Order</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Editing-References-Tab">Check Reference Tables</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables">LU Schema: Group and Ungroup Tables</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema,-Changing-a-Root-Table">LU Schema: Change Root Table</a></li>
