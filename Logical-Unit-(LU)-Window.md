@@ -59,7 +59,7 @@ To make the structure of the table schema clearer, group or ungroup a list of ta
 <tbody>
 <tr style="mso-yfti-irow: 0; mso-yfti-firstrow: yes; mso-prop-change: 'Einav Velan' 20200412T1629;">
 <td style="width: 119px;">
-<p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Properties">Properties Tab</a>
+<p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Properties"><b>Properties Tab<b></a>
 </td>
 <td style="width: 414px;">
 <p>Contains the properties on an LU level.</p>
@@ -75,7 +75,7 @@ To make the structure of the table schema clearer, group or ungroup a list of ta
 </tr>
 <tr style="mso-yfti-irow: 2; mso-prop-change: 'Einav Velan' 20200412T1629;">
 <td style="width: 119px;">
-<p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F#what-is-enrichment-order">Enrichment Order Tab</p>
+<p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-Is-an-Enrichment-Function%3F#what-is-enrichment-order"><b>Enrichment Order Tab<b></p>
 </td>
 <td style="width: 414px;">
 <p>Defines the execution order of enrichment functions  using the up and down arrows. Only enrichment functions that are directly related to specific LU tables are included in the display. </p>
