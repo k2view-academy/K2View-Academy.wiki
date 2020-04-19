@@ -55,7 +55,7 @@ Auto Discovery supports the following modes:
 </tr>
 <tr>
 <td width="160">
-<p>**Enable Backwards Discovery Checkbox**</p>
+<p><b>Enable Backwards Discovery Checkbox<b></p>
 <p>&nbsp;</p>
 </td>
 <td colspan="2" width="444">
@@ -65,7 +65,7 @@ Auto Discovery supports the following modes:
 </tr>
 <tr>
 <td rowspan="4" width="160">
-<p>**Medium Mode Parameters**</p>
+<p><b>Medium Mode Parameters<b></p>
 </td>
 <td colspan="2" width="444">
 <p>These optional settings are only displayed when Medium Mode is checked in the left pane.</p>
