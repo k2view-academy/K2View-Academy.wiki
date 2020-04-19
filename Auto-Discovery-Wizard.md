@@ -44,7 +44,7 @@ Auto Discovery supports the following modes:
 <tbody>
 <tr>
 <td width="160">
-<p><b>Tables Regular Expression Checkbox<b></p>
+<p><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard#step-4-check-the-erd-diagram"><b>Tables Regular Expression Checkbox<b></a></p>
 </td>
 <td colspan="2" width="800">
 <p>Optional. To limit the number of tables included in the Auto Discovery Wizard, define a subset of the source DB tables to be connected.</p>
