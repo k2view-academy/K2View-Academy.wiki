@@ -25,7 +25,7 @@ Using our example from above (Customer 360):
    * LUI = one single customer database.
 Fabric will hold 35 million instances (LUI) of the Customer LUT. That is, one physical database for each customer.
 
-## Things to Consider Before Deigning an LU 
+## Things to Consider Before Designing an LU 
 Every Fabric project starts by defining its LUs. Analyze the business requirements and understand how the consuming application will use the data. Use this information to define the different Digital Entities to implement and build an LU for each Digital Entity.
 
 
