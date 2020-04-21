@@ -10,7 +10,7 @@ The Fabric Studio [**Auto Discovery Wizard**](https://github.com/k2view-academy/
 ### How Do I Add the Auto Discovery Functionality to an Existing Schema?
 Auto Discovery allows you to append or override existing LU and can be useful when there is a need to add additional tables to an existing Schema from a different interface. 
 
-To use the [Auto Discovery Wizard](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard) to add tables to an LU schema, do either:
+To use the [**Auto Discovery Wizard**](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard) to add tables to an LU schema, do either:
 
 **Option 1**
 1. Go to the **Project Tree**, right click the **LU Name** and the click **Auto Discovery Wizard**.
