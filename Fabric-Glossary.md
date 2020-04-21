@@ -43,7 +43,7 @@ The Fabric Set Sync command is used to set the Sync Mode.
 Defines how the Sync will be performed (sync policy):<br /> 
 NONE - Do not sync.<br /> 
 Time Interval - Sync is performed automatically at the predefined time. Format = D.HH:DD:MM. Default = 1 Day.<br /> 
-Inherited - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema.<br />  
+Inherited - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema.  
 Decision function - Sync is performed according to a decision function which returns a True / False Boolean parameter.
 The Sync Method can be set on LU Schema, LU Table, or Table Population levels.
 
@@ -79,7 +79,7 @@ A Lookup is an object that is added to a table population to get information fro
 A Fabric object that transforms data from one set of valid values to another and enables the execution of various transformation rules. 
 
 ### Interfaces
-An Interface is a data communication channel between Fabric and any external systems.<br />  
+An Interface is a data communication channel between Fabric and any external systems.  
 When multiple data sources are used by a Logical Unit, additional interfaces can be defined. The interface types are:
 * DB Interface - enables the connections of the Fabric server to databases like SQL Server, PostgreSQL or Oracle (data and metadata).
 * Non-DB Interface - used to define a connection with data provisioning systems that are not databases. For example, search engines, FTP servers or a message queue.
