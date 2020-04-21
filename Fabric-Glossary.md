@@ -17,7 +17,7 @@ A list of Instance IDs (LUIs), used as part of a batch data extraction and trans
 ### LU Table 
 The basic building block of a logical unit which defines a digital entity’s data, including columns, PKs, indexes and triggers. A logical unit may have one or many LU tables.
 
-### Root Table
+### [Root Table](https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Defining-the-Root-Table-and-Instances-ID-Column)
 The main table in the logical unit. Based on the table’s primary key field/s the instance ID is derived in addition to the LU and the schema’s relationship. Only one LU table in an LUT can be set as a Root Table.
 
 ### Table Population
