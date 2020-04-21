@@ -33,13 +33,10 @@ Micro-database, a data lake used for the storage of each digital entity instance
 A process that updates / modifies the source data connected within Fabric. The Sync process executes and extracts the transformation logic of a given instance on the LU tables and also populates its data into Fabric.
 
 ### Sync Mode
-The synchronization mode of an instance from source systems.\
-
-ON - Run the sync based on the sync method. This is the default mode.\
-
-OFF - Don’t sync.\
-
-FORCE - Always sync.
+The synchronization mode of an instance from source systems.<br /> 
+ON - Run the sync based on the sync method. This is the default mode.<br /> 
+OFF - Don’t sync.<br /> 
+FORCE - Always sync.<br /> 
 The Fabric Set Sync command is used to set the Sync Mode.
 
 ### Sync Method
