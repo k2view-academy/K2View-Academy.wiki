@@ -10,7 +10,7 @@ A new [Logical Unit (LU)](https://github.com/k2view-academy/K2View-Academy/wiki/
     * Do not check **Open LU Auto Discovery** and manually build the **Logical Unit**. 
 4. Click **OK**.
 
-[Click for more information about the LU Creation Steps.](https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-(LU)-Overview)
+[Click for more information about the LU Creation Steps.](https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-Overview)
 
 
 ### How Do I Duplicate a Logical Unit (LU)?
