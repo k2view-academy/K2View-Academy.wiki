@@ -34,6 +34,100 @@ Digital Entity data is often split between different data sources. In some cases
 
 Below is a table of **pros and cons** of each alternative:
 
+<table role="table" width="800">
+<tbody>
+<tr>
+<td width="300">
+<p><strong>tem</strong></p>
+</td>
+<td width="250">
+<p><strong>LU per Digital Entity</strong></p>
+</td>
+<td width="250">
+<p><strong>LU per Digital Entity and data source</strong></p>
+</td>
+</tr>
+<tr>
+<td width="300">
+<p>Ease of writing APIs</p>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
+</td>
+</tr>
+<tr>
+<td width="300">
+<p>Replacing a data source</p>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
+</td>
+</tr>
+<tr>
+<td width="300">
+<p>Small amount of data in LU</p>
+</td>
+<td style="text-align: center;" width="300">
+<h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
+</td>
+</tr>
+<tr>
+<td width="250">
+<p>Maintenance, handling a less complex schema and internal relationships</p>
+</td>
+<td style="text-align: center;" width="300">
+<h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
+</td>
+</tr>
+<tr>
+<td width="250">
+<p>Implementing a real-time action based on an event like a Golden Gate update, when the action depends on multiple data systems</p>
+</td>
+<td style="text-align: center;" width="300">
+<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
+</td>
+</tr>
+<tr>
+<td width="250">
+<p>Performance of real-time updates</p>
+</td>
+<td style="text-align: center;" width="300">
+<h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
+</td>
+</tr>
+<tr>
+<td width="250">
+<p>Tuning the migration process</p>
+</td>
+<td style="text-align: center;" width="300">
+<h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
+</td>
+<td style="text-align: center;" width="250">
+<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
+</td>
+</tr>
+</tbody>
+</table>
+
+
 <table width="800">
 <tbody>
 <tr>
