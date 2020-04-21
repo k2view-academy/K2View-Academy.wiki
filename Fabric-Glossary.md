@@ -2,7 +2,7 @@
 A digital version of a person, place, or a thing which is usually correlated to a business entity.
 
 ### [Logical Unit (LU)](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-Overview) / Logical Unit Type (LUT)
-A Logical Unit (LU) or Logical Unit Type (LUT) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a digital entity.\ 
+A Logical Unit (LU) or Logical Unit Type (LUT) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a digital entity. 
 An LUT represents a specific [Logical Unit schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window) / modeling.
 
 ### LU Instance (LUI)
