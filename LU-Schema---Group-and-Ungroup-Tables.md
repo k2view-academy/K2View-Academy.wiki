@@ -14,4 +14,4 @@ Click the **Grouped SubGraph** and click the **Ungroup SubGraph** icon:
 \
 Click for more information about the Diagram Toolbars.
 \
-[Click for more information about Logical Unit Schema Window Toolbar.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-schema-window-toolbar)
+[Click for more information about Logical Unit Schema Window Toolbar.](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window#logical-unit-lu-schema-window-toolbar)
