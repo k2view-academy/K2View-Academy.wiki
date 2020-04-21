@@ -2,7 +2,7 @@
 A digital version of a person, place, or a thing which is usually correlated to a business entity.
 
 ### [Logical Unit (LU)](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-Overview) / Logical Unit Type (LUT)
-A Logical Unit (LU) or Logical Unit Type (LUT) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a digital entity. 
+A Logical Unit (LU) or Logical Unit Type (LUT) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a digital entity.<br /> 
 An LUT represents a specific [Logical Unit schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window) / modeling.
 
 ### LU Instance (LUI)
@@ -40,10 +40,10 @@ FORCE - Always sync.<br />
 The Fabric Set Sync command is used to set the Sync Mode.
 
 ### Sync Method
-Defines how the Sync will be performed (sync policy):
-NONE - Do not sync.
-Time Interval - Sync is performed automatically at the predefined time. Format = D.HH:DD:MM. Default = 1 Day.
-Inherited - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema. 
+Defines how the Sync will be performed (sync policy):<br /> 
+NONE - Do not sync.<br /> 
+Time Interval - Sync is performed automatically at the predefined time. Format = D.HH:DD:MM. Default = 1 Day.<br /> 
+Inherited - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema.<br />  
 Decision function - Sync is performed according to a decision function which returns a True / False Boolean parameter.
 The Sync Method can be set on LU Schema, LU Table, or Table Population levels.
 
@@ -79,7 +79,7 @@ A Lookup is an object that is added to a table population to get information fro
 A Fabric object that transforms data from one set of valid values to another and enables the execution of various transformation rules. 
 
 ### Interfaces
-An Interface is a data communication channel between Fabric and any external systems. 
+An Interface is a data communication channel between Fabric and any external systems.<br />  
 When multiple data sources are used by a Logical Unit, additional interfaces can be defined. The interface types are:
 * DB Interface - enables the connections of the Fabric server to databases like SQL Server, PostgreSQL or Oracle (data and metadata).
 * Non-DB Interface - used to define a connection with data provisioning systems that are not databases. For example, search engines, FTP servers or a message queue.
@@ -105,7 +105,7 @@ The order that LU tables are populated in an LU Schema is defined by Fabric when
 The Query Builder is an embedded visual query building component in Fabric Studio that allows you to build complex SQL queries using a predefined Fabric interface. Basic knowledge of SQL concepts is required to use the Query Builder.
 
 ### Swagger
-Fabric Studio supports invocation and testing of Web Services using Swagger. Swagger (Open Source under Apache License 2.0) is a specification and complete framework implementation for describing, producing, consuming, and visualizing RESTful Web Services.
+Fabric Studio supports invocation and testing of Web Services using Swagger. Swagger (Open Source under Apache License 2.0) is a specification and complete framework implementation for describing, producing, consuming, and visualizing RESTful Web Services.<br /> 
 To connect to Swagger:
 * Go to the following URL and specify the IP address of your Fabric server: http://<Fabric server>:3213/api 
        **or** 
