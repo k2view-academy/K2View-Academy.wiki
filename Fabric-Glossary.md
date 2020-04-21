@@ -80,7 +80,8 @@ A Fabric object that transforms data from one set of valid values to another and
 
 ### Interfaces
 An Interface is a data communication channel between Fabric and any external systems.  
-When multiple data sources are used by a Logical Unit, additional interfaces can be defined. The interface types are:
+When multiple data sources are used by a Logical Unit, additional interfaces can be defined. 
+The interface types are:
 * DB Interface - enables the connections of the Fabric server to databases like SQL Server, PostgreSQL or Oracle (data and metadata).
 * Non-DB Interface - used to define a connection with data provisioning systems that are not databases. For example, search engines, FTP servers or a message queue.
 
