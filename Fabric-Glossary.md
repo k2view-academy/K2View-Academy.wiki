@@ -45,6 +45,7 @@ Defines how the Sync will be performed (sync policy):<br />
 * Time Interval - Sync is performed automatically at the predefined time. Format = D.HH:DD:MM. Default = 1 Day.<br /> 
 * Inherited - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema.  
 * Decision function - Sync is performed according to a decision function which returns a True / False Boolean parameter.
+
 The Sync Method can be set on LU Schema, LU Table, or Table Population levels.
 
 ### WS
