@@ -4,7 +4,7 @@ To add a table to an LU Schema, do either:
 
 1. Use the [Auto Discovery Wizard](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard) to create or edit an LU whereby the tables and their populations are automatically created and added to the LU schema.
 2. Drag a **DB Table** into the **LU Schema** window:\
-   a. Go to the [DB Objects tab](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-tabs) of the [LU Schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window). \
+   a. Go to the [DB Objects tab](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window#logical-unit-lu-tabs) of the [LU Schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window). \
    b. Click **DB Connection** and then click the **DB interface**.\
    c. Click the **Tables** and then drag them into the **LU Schema**. You can drag several tables.\
    d. Check either: 
@@ -17,7 +17,7 @@ The selected tables are automatically created with the selected type of populati
 
 
 3. Drag a **Table** into the LU **Schema window**:\
-    a. Go to the [Objects tab](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window#logical-unit-lu-tabs) of the [LU Schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-(LU)-Window).\
+    a. Go to the [Objects tab](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window#logical-unit-lu-tabs) of the [LU Schema](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window).\
     b. Select a **Table** and drag it into the **LU Schema** window.
 
 
