@@ -1,4 +1,4 @@
-A new [Logical Unit (LU)](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-(LU)---Overview) can be added by either:
+A new [Logical Unit (LU)](https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-Overview) can be added by either:
 * Creating a new Logical Unit.
 * Duplicating a Logical Unit and saving it. 
 
