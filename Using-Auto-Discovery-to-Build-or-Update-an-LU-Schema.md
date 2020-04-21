@@ -4,7 +4,7 @@ The Fabric Studio [**Auto Discovery Wizard**](https://github.com/k2view-academy/
 
 1. Go to the **Project Tree**, right click **Logical Units** and then click **New Logical Unit** to display the **Logical Unit** dialog box. 
 2. Complete the **Name** field.
-3. By default the **Open LU Auto Discovery** option is checked whereby the [Auto Discovery Wizard](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard) automatically opens. To manually create an **LU**, uncheck **Open LU Auto Discovery**.  
+3. By default the **Open LU Auto Discovery** option is checked whereby the [**Auto Discovery Wizard**](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard) automatically opens. To manually create an **LU**, uncheck **Open LU Auto Discovery**.  
 4. Click **OK**. 
 
 ### How Do I Add the Auto Discovery Functionality to an Existing Schema?
