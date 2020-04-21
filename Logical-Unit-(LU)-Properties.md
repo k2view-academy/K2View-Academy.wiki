@@ -31,7 +31,7 @@ The Properties tab in the LU window contains the following properties:
 <p><strong>IID Finder properties</strong></p>
 </td>
 <td width="700">
-<p>Enables the IID Finder to enable a proactive sync on the LU.</p>
+<p>Enables the IID Finder to proactively sync on the LU.</p>
 </td>
 </tr>
 <tr>
