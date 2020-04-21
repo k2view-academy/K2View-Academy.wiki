@@ -25,5 +25,5 @@
   <li>Fabric Overview
     <ul>
       <li><a href=" https://github.com/k2view-academy/K2View-Academy/wiki/What-is-Fabric%3F">What is Fabric?</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary">Fabric Glossary"</a><li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary">Fabric Glossary</a><li>
 
