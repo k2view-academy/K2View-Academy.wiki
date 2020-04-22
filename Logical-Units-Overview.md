@@ -76,7 +76,7 @@ Below is a table of **pros and cons** of each alternative:
 <td style="text-align: center;" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td style="text-align: center;" width="250">
+<td align=center; width="250">
 <h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
 </td>
 </tr>
