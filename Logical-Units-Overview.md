@@ -38,7 +38,7 @@ Below is a table of **pros and cons** of each alternative:
 <tbody>
 <tr>
 <td width="300">
-<p><strong>tem</strong></p>
+<p><strong>Item</strong></p>
 </td>
 <td width="250">
 <p><strong>LU per Digital Entity</strong></p>
