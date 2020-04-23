@@ -10,7 +10,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>### Digital Entity</p>
+### <p>Digital Entity</p>
 </td>
 <td width="482">
 <p>A digital version of a person, place, or a thing which is usually correlated to a business entity.</p>
