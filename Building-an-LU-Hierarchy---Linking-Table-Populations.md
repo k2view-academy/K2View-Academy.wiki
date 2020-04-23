@@ -20,7 +20,7 @@ The INVOICE Table Population object can be linked to the BALANCE LU Table by two
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_valid_link_by_2_fields.png)
 
-    **Example 2:**
+  **Example 2:**\
 Linking the INVOICE Table Population object to two different LU Tables - BALANCE and SUBSCRIBER is invalid.
 
 ![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Invalid_link_by_2_fields.png)
