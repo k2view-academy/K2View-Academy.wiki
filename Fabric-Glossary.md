@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>LU Instance (LUI)</p>
+<h3><strong>LU Instance (LUI)<strong>
 </td>
 <td width="482">
 <p>Logical Unit Instance (LUI), a specific instance of a logical unit. For example, the data from a specific Customer ID.</p>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Instance ID</p>
+<h3><strong>Instance ID<strong>
 </td>
 <td width="482">
 <p>The Instance ID is a unique digital entity identifier of each LUI. For example, Customer ID 12345 represents a specific customer of a CUSTOMER logical unit type. This ID is set as the logical unit&rsquo;s Root Table PK column.</p>
