@@ -3,7 +3,7 @@ The LU Schema creation process can be initiated using K2View’s [Auto-Discovery
 Creating a Logical Unit involves several steps. The following is an overview of the main steps :
 
 
-![image](https://user-images.githubusercontent.com/61159307/78465936-5e117b80-7704-11ea-911f-5f1727ed5015.png)
+![image](https://user-images.githubusercontent.com/61159307/80115885-f5445300-858d-11ea-9edb-7e9eb6ac30d5.png)
 
 You can also duplicate an LU in your project and save it as a new LU:
 1. Right click the **Logical Unit** and select **Duplicate Logical Unit**.
