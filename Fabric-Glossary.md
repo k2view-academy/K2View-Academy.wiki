@@ -115,10 +115,10 @@
 </td>
 <td width="482">
 <p>Defines how the Sync will be performed (sync policy):</p>
-<p>NONE - Do not sync.</p>
-<p>Time Interval - Sync is performed automatically at the predefined time. Format = D.HH:DD:MM. Default = 1 Day.</p>
-<p>Inherited - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema.</p>
-<p>Decision function - Sync is performed according to a decision function which returns a True / False Boolean parameter.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NONE - Do not sync.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Time Interval - Sync is performed automatically at the predefined time. Format = D.HH:DD:MM. Default = 1 Day.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Inherited - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Decision function - Sync is performed according to a decision function which returns a True / False Boolean parameter.</p>
 <p>The Sync Method can be set on LU Schema, LU Table, or Table Population levels.</p>
 </td>
 </tr>
