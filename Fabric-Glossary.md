@@ -99,26 +99,26 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Sync mode<strong>
+<h3><strong>Sync Mode<strong>
 </td>
 <td width="482">
 <p>The synchronization mode of an instance from source systems.</p>
-<p>ON - Run the sync based on the sync method. This is the default mode.</p>
-<p>OFF - Don&rsquo;t sync.</p>
-<p>FORCE - Always sync.</p>
+<p><b>ON</b> - Run the sync based on the sync method. This is the default mode.</p>
+<p><b>OFF</b> - Don&rsquo;t sync.</p>
+<p><b>FORCE</b> - Always sync.</p>
 <p>The Fabric Set Sync command is used to set the Sync Mode.</p>
 </td>
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Sync method<strong>
+<h3><strong>Sync Method<strong>
 </td>
 <td width="482">
 <p>Defines how the Sync will be performed (sync policy):</p>
-<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NONE - Do not sync.</p>
-<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Time Interval - Sync is performed automatically at the predefined time. Format = D.HH:DD:MM. Default = 1 Day.</p>
-<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Inherited - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema.</p>
-<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Decision function - Sync is performed according to a decision function which returns a True / False Boolean parameter.</p>
+<p><b>NONE</b> - Do not sync.</p>
+<p><b>Time Interval</b> - Sync is performed automatically at the predefined time. Format = D.HH:DD:MM. Default = 1 Day.</p>
+<p><b>Inherited</b> - Each LU level inherits the sync rule of its direct parent branch. For example, the LU table population inherits from the LU table and the LU table inherits from the LUT schema.</p>
+<p><b>Decision function</b> - Sync is performed according to a decision function which returns a True / False Boolean parameter.</p>
 <p>The Sync Method can be set on LU Schema, LU Table, or Table Population levels.</p>
 </td>
 </tr>
@@ -181,7 +181,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Enrichment order<strong>
+<h3><strong>Enrichment Order<strong>
 </td>
 <td width="482">
 <p>Defines the order of the Enrichment Functions &nbsp;execution. The order is set in the Logical Unit Schema&rsquo;s properties.</p>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>translation<strong>
+<h3><strong>Translation<strong>
 </td>
 <td width="482">
 <p>A Fabric object that transforms data from one set of valid values to another and enables the execution of various transformation rules&nbsp;.</p>
@@ -209,14 +209,15 @@
 </td>
 <td width="482">
 <p>An Interface is a data communication channel between Fabric and any external systems.</p>
-<p>When multiple data sources are used by a Logical Unit, additional interfaces can be defined. The interface types are:</p>
-<p>&middot;&nbsp;&nbsp;&nbsp; DB Interface - enables the connections of the Fabric server to databases like SQL Server, PostgreSQL or Oracle (data and metadata).</p>
-<p>&middot;&nbsp;&nbsp;&nbsp; Non-DB Interface - used to define a connection with data provisioning systems that are not databases. For example, search engines, FTP servers or a message queue.</p>
+<p>When multiple data sources are used by a Logical Unit, additional interfaces can be defined.</p> 
+<p>The interface types are:</p>
+<p><b>DB Interface</b> - enables the connections of the Fabric server to databases like SQL Server, PostgreSQL or Oracle (data and metadata).</p>
+<p><b>Non-DB Interface</b> - used to define a connection with data provisioning systems that are not databases. For example, search engines, FTP servers or a message queue.</p>
 </td>
 </tr>
 <tr>
 <td width="123">
-<h3><strong>database types<strong>
+<h3><strong>Database Types<strong>
 </td>
 <td width="482">
 <p>New database types can be defined without additional enhancement to the product, depending on their specifications and whether they have a &nbsp;JDBC driver. Database types that are part of the Product package can be edited or overridden, but may require customization.</p>
@@ -248,7 +249,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Execution order<strong>
+<h3><strong>Execution Order<strong>
 </td>
 <td width="482">
 <p>The order that LU tables are populated in an LU Schema is defined by Fabric when the LU Schema is created. The LU Schema root table is always populated first and by default, its population order is set to 1 since it is the first one to be executed.</p>
@@ -256,7 +257,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Query builder<strong>
+<h3><strong>Query Builder<strong>
 </td>
 <td width="482">
 <p>The Query Builder is an embedded visual query building component in Fabric Studio that allows you to build complex SQL queries using a predefined Fabric interface. Basic knowledge of SQL concepts is required to use the Query Builder.</p>
@@ -269,9 +270,9 @@
 <td width="482">
 <p>Fabric Studio supports invocation and testing of Web Services using Swagger. Swagger (Open Source under Apache License 2.0) is a specification and complete framework implementation for describing, producing, consuming, and visualizing RESTful Web Services.</p>
 <p>To connect to Swagger:</p>
-<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Go to the following URL and specify the IP address of your Fabric server: http://&lt;Fabric server&gt;:3213/api</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; or</p>
-<p>&middot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Set the Web Service invoke path template in your User preferences - Server configuration to static/swaggerUI/dist/index.html#/&lt;CATEGORY&gt;/&lt;WS_VERB&gt;_&lt;WS_PATH&gt;</p>
+<p>Go to the following URL and specify the IP address of your Fabric server: http://&lt;Fabric server&gt;:3213/api</p>
+<p>     or</p>
+<p>Set the Web Service invoke path template in your User preferences - Server configuration to static/swaggerUI/dist/index.html#/&lt;CATEGORY&gt;/&lt;WS_VERB&gt;_&lt;WS_PATH&gt;</p>
 </td>
 </tr>
 <tr>
