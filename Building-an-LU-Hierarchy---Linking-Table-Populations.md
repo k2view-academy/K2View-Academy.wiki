@@ -8,25 +8,26 @@ An LU Schema structure displays a hierarchical representation of the data relate
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Population_Link_Address_to_Customer.png)
 
-
+**__**
   * Population 2, populates the the installation address of each subscription. It is linked to the SUBSCRIBER table and selects the source address records that belong to the SUSBCRIBER_ID.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Population_Link_Address_to_Subscriber.png)
 
-A link from a Table Population object to a parent LU Table can be based on several columns where all columns must be linked to the **same parent LU Table**.
+* A link from a Table Population object to a parent LU Table can be based on several columns where all columns must be linked to the **same parent LU Table**.
 
-**Example 1:**\
+  **Example 1:**\
 The INVOICE Table Population object can be linked to the BALANCE LU Table by two columns: SUBSCRIBER_ID and BALANCE. This is a valid link.
 
 ![image](https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_valid_link_by_2_fields.png)
 
-**Example 2:**
+    **Example 2:**
 Linking the INVOICE Table Population object to two different LU Tables - BALANCE and SUBSCRIBER is invalid.
 
 ![image](https://k2vacademy.s3.eu-west-2.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.12_%20Link%20table%20populations_knowledge_Item/1_12_Invalid_link_by_2_fields.png)
 
-The DB Query  population filters the selected data based on the link to the parent LU Table. For example, the parent table of ADDRESS is CUSTOMER. The ADDRESS DB Query selects the ADDRESS records that belong to the CUSTOMER_ID of each LU Instance.
-Note: An LU Table can be added to an LU Schema without a Table Population object. This table is not populated by the sync of the instance, but can be populated by a separate transaction.
+* The DB Query  population filters the selected data based on the link to the parent LU Table. For example, the parent table of ADDRESS is CUSTOMER. The ADDRESS DB Query selects the ADDRESS records that belong to the CUSTOMER_ID of each LU Instance.
+
+**Note:** An LU Table can be added to an LU Schema without a Table Population object. This table is not populated by the sync of the instance, but can be populated by a separate transaction.
 
 
 ## What are the Table Population's Input Arguments?
