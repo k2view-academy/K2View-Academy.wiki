@@ -10,7 +10,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Digital Entity</p>
+<p>### Digital Entity</p>
 </td>
 <td width="482">
 <p>A digital version of a person, place, or a thing which is usually correlated to a business entity.</p>
@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Logical Unit (LU) / Logical Unit Type (LUT)</p>
+<p>### Logical Unit (LU) / Logical Unit Type (LUT)</p>
 </td>
 <td width="482">
 <p>A Logical Unit (LU) or Logical Unit Type (LUT) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a digital entity&nbsp;.</p>
