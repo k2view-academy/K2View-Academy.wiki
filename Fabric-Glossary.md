@@ -1,7 +1,7 @@
 <table>
 <tbody>
 <tr>
-<td width="123">
+<td width="200">
 <p>Item</p>
 </td>
 <td width="482">
