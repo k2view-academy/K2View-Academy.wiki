@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Instance group</p>
+<h3><strong>Instance group<strong>
 </td>
 <td width="482">
 <p>A list of Instance IDs (LUIs), used as part of a batch data extraction and transformation into Fabric. Usually constructed by a SQL query.</p>
@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>LU Table</p>
+<h3><strong>LU Table<strong>
 </td>
 <td width="482">
 <p>The basic building block of a logical unit which defines a digital entity&rsquo;s data, including columns, PKs, indexes and triggers. A logical unit may have one or many LU tables.</p>
@@ -59,7 +59,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Root Table</p>
+<h3><strong>Root Table<strong>
 </td>
 <td width="482">
 <p>The main table in the logical unit. Based on the table&rsquo;s primary key field/s the instance ID is derived in addition to the LU and the schema&rsquo;s relationship. Only one LU table in an LUT can be set as a Root Table.</p>
@@ -67,7 +67,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Table population</p>
+<h3><strong>Table population<strong>
 </td>
 <td width="482">
 <p>Defines the data transformation and mapping rules from a source into a targeted LU table. An LU table can contain several table populations.</p>
@@ -75,7 +75,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Source Object</p>
+<h3><strong>Source Object<strong>
 </td>
 <td width="482">
 <p>A population rule, either a query or function, used as a source input to the LU table.</p>
@@ -83,7 +83,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>MDB</p>
+<h3><strong>MDB<strong>
 </td>
 <td width="482">
 <p>Micro-database, a data lake used for the storage of each digital entity instance. An MDB is stored as an SQLite file and also as a Blob field in the Cassandra Entity table, depending on the LU Schema&rsquo;s Store property definition.</p>
@@ -91,7 +91,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Sync</p>
+<h3><strong>Sync<strong>
 </td>
 <td width="482">
 <p>A process that updates / modifies the source data connected within Fabric. The Sync process executes and extracts the transformation logic of a given instance on the LU tables and also populates its data into Fabric.</p>
@@ -99,7 +99,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Sync mode</p>
+<h3><strong>Sync mode<strong>
 </td>
 <td width="482">
 <p>The synchronization mode of an instance from source systems.</p>
@@ -111,7 +111,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Sync method</p>
+<h3><strong>Sync method<strong>
 </td>
 <td width="482">
 <p>Defines how the Sync will be performed (sync policy):</p>
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>WS</p>
+<h3><strong>WS<strong>
 </td>
 <td width="482">
 <p>Web Service, a Java function that can be exposed through Fabric&rsquo;s Web Service Layer.</p>
@@ -132,7 +132,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Common (Reference)</p>
+<h3><strong>Common (Reference)<strong>
 </td>
 <td width="482">
 <p>A Fabric allocated area for tables defined as Reference (metadata). These tables can be used by all LUI or within a specific LU instances. For example; the postal code of a customer&rsquo;s address.</p>
@@ -140,7 +140,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>ETL</p>
+<h3><strong>ETL<strong>
 </td>
 <td width="482">
 <p>Extract Transform Load.</p>
@@ -148,7 +148,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Data viewer</p>
+<h3><strong>Data viewer<strong>
 </td>
 <td width="482">
 <p>A Fabric Studio capability, which allows you to view the Logical Unit Instance stored in memory as a database file.</p>
@@ -157,7 +157,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>CQL</p>
+<h3><strong>CQL<strong>
 </td>
 <td width="482">
 <p>Cassandra Query Language. CQL is used by Fabric&rsquo;s Cassandra DB to query internal key spaces and tables.</p>
@@ -165,7 +165,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>SOR</p>
+<h3><strong>SOR<strong>
 </td>
 <td width="482">
 <p>System of Record, refers to the source system / application. This functionality enables running a single transaction on a specific LU table of the Instance ID, or on the (common) Reference table.&nbsp;This functionality enables Fabric to become the master of the data rather than syncing data from external systems.</p>
@@ -173,7 +173,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Distributed DB</p>
+<h3><strong>Distributed DB<strong>
 </td>
 <td width="482">
 <p>A&nbsp;distributed database is&nbsp;a&nbsp;database&nbsp;that consists of two or more files located in different sites either on the same network or on entirely&nbsp; different networks. Sections of the&nbsp;database are&nbsp;stored in multiple physical locations whereby processing&nbsp;is distributed&nbsp;among multiple&nbsp;database&nbsp;nodes. This make them easy to expand and resilient. Fabric reduces greatly their processing complexity associated to their architecture &nbsp;</p>
@@ -181,7 +181,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Enrichment order</p>
+<h3><strong>Enrichment order<strong>
 </td>
 <td width="482">
 <p>Defines the order of the Enrichment Functions &nbsp;execution. The order is set in the Logical Unit Schema&rsquo;s properties.</p>
@@ -189,7 +189,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Lookup</p>
+<h3><strong>Lookup<strong>
 </td>
 <td width="482">
 <p>A Lookup is an object that is added to a table population to get information from a source DB, LU table or reference table.</p>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>translation</p>
+<h3><strong>translation<strong>
 </td>
 <td width="482">
 <p>A Fabric object that transforms data from one set of valid values to another and enables the execution of various transformation rules&nbsp;.</p>
@@ -205,7 +205,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Interfaces</p>
+<h3><strong>Interfaces<strong>
 </td>
 <td width="482">
 <p>An Interface is a data communication channel between Fabric and any external systems.</p>
@@ -216,7 +216,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>database types</p>
+<h3><strong>database types<strong>
 </td>
 <td width="482">
 <p>New database types can be defined without additional enhancement to the product, depending on their specifications and whether they have a &nbsp;JDBC driver. Database types that are part of the Product package can be edited or overridden, but may require customization.</p>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Globals</p>
+<h3><strong>Globals<strong>
 </td>
 <td width="482">
 <p>Globals are used when a variable with the same value is required repeatedly by various Fabric objects. A Global can be defined within a shared scope or locally in the LUT.</p>
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>user jobs</p>
+<h3><strong>User Jobs<strong>
 </td>
 <td width="482">
 <p>A Fabric mechanism that executes a light-weight function either manually or automatically using a predefined Scheduler. For example, time interval.</p>
@@ -240,7 +240,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Parsers</p>
+<h3><strong>Parsers<strong>
 </td>
 <td width="482">
 <p>Graphical map that defines data transformation and mapping rules from a source. For example, a DB table or Input file into&nbsp; Fabric distributed storage (Cassandra). Parsers use the same mechanism as jobs for execution which can be manual or automatic.</p>
@@ -248,7 +248,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Execution order</p>
+<h3><strong>Execution order<strong>
 </td>
 <td width="482">
 <p>The order that LU tables are populated in an LU Schema is defined by Fabric when the LU Schema is created. The LU Schema root table is always populated first and by default, its population order is set to 1 since it is the first one to be executed.</p>
@@ -256,7 +256,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Query builder</p>
+<h3><strong>Query builder<strong>
 </td>
 <td width="482">
 <p>The Query Builder is an embedded visual query building component in Fabric Studio that allows you to build complex SQL queries using a predefined Fabric interface. Basic knowledge of SQL concepts is required to use the Query Builder.</p>
@@ -264,7 +264,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Swagger</p>
+<h3><strong>Swagger<strong>
 </td>
 <td width="482">
 <p>Fabric Studio supports invocation and testing of Web Services using Swagger. Swagger (Open Source under Apache License 2.0) is a specification and complete framework implementation for describing, producing, consuming, and visualizing RESTful Web Services.</p>
@@ -276,7 +276,7 @@
 </tr>
 <tr>
 <td width="123">
-<p>Deployment</p>
+<h3><strong>Deployment<strong>
 </td>
 <td width="482">
 <p>The action of applying the Fabric Studio component into the Fabric server (DB). A newly created Fabric component or an updated one will not be reflected in the Fabric DB until they are deployed to the Fabric Server.</p>
