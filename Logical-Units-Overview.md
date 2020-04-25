@@ -51,10 +51,11 @@ Below is a table of **pros and cons** of each alternative:
 <td width="300">
 <p>Ease of writing APIs</p>
 </td>
-<td style="text-align: center;" width="250">
-<h2><span style="color: #00ff00;"><strong>     +</strong></span></h2>
+<td align="center" width="250">
+<h2>
+<div class="text-green"><strong>+<strong></div>
 </td>
-<td style="text-align: center;" width="250">
+<td align="center" width="250">
 <h2><span style="color: #ff0000;"><strong>     -</strong></span></h2>
 </td>
 </tr>
@@ -62,10 +63,10 @@ Below is a table of **pros and cons** of each alternative:
 <td width="300">
 <p>Replacing a data source</p>
 </td>
-<td style="text-align: center;" width="250">
+<td align="center" width="250">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td style="text-align: center;" width="250">
+<td align="center" width="250" class="green">
 <h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
 </td>
 </tr>
@@ -73,7 +74,7 @@ Below is a table of **pros and cons** of each alternative:
 <td width="300">
 <p>Small amount of data in LU</p>
 </td>
-<td style="text-align: center;" width="300">
+<td align="center" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
 <td align="center" width="250">
@@ -84,10 +85,10 @@ Below is a table of **pros and cons** of each alternative:
 <td width="250">
 <p>Maintenance, handling a less complex schema and internal relationships</p>
 </td>
-<td style="text-align: center;" width="300">
+<td align="center" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td style="text-align: center;" width="250">
+<td align="center" width="250">
 <h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
 </td>
 </tr>
@@ -95,10 +96,10 @@ Below is a table of **pros and cons** of each alternative:
 <td width="250">
 <p>Implementing a real-time action based on an event like a Golden Gate update, when the action depends on multiple data systems</p>
 </td>
-<td style="text-align: center;" width="300">
+<td align="center" width="300">
 <h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
 </td>
-<td style="text-align: center;" width="250">
+<td align="center" width="250">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
 </tr>
@@ -106,10 +107,10 @@ Below is a table of **pros and cons** of each alternative:
 <td width="250">
 <p>Performance of real-time updates</p>
 </td>
-<td style="text-align: center;" width="300">
+<td align="center" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td style="text-align: center;" width="250">
+<td align="center" width="250">
 <h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
 </td>
 </tr>
@@ -117,10 +118,10 @@ Below is a table of **pros and cons** of each alternative:
 <td width="250">
 <p>Tuning the migration process</p>
 </td>
-<td style="text-align: center;" width="300">
+<td align="center" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td style="text-align: center;" width="250">
+<td align="center" width="250">
 <h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
 </td>
 </tr>
