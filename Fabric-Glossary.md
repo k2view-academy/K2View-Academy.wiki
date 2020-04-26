@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>LU Instance (LUI)<strong>
+<h3><strong>LUI<strong>
 </td>
 <td width="482">
 <p>Logical Unit Instance (LUI), a specific instance of a logical unit. For example, the data for a specific Customer ID.</p>
