@@ -22,7 +22,7 @@
 </td>
 <td width="482">
 <p>A Logical Unit (LU) or Logical Unit Type (LUT) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a digital entity&nbsp;.</p>
-<p>An LUT represents a specific logical unit schema&nbsp; / modeling.</p>
+
 </td>
 </tr>
 <tr>
