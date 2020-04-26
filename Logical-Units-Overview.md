@@ -51,10 +51,7 @@ Below is a table of **pros and cons** of each alternative:
 <td width="300">
 <p>Ease of writing APIs</p>
 </td>
-<td align="center" width="250">
-<h2>
-<div class="text-green"><strong>+<strong></div>
-</td>
+<td align="center" width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/V_sign.png" alt="" </td>
 <td align="center" width="250">
 <h2><span style="color: #ff0000;"><strong>     -</strong></span></h2>
 </td>
@@ -66,9 +63,7 @@ Below is a table of **pros and cons** of each alternative:
 <td align="center" width="250">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td align="center" width="250" class="green">
-<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
-</td>
+<td align="center" width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/V_sign.png" alt="" </td>
 </tr>
 <tr>
 <td width="300">
@@ -86,17 +81,13 @@ Below is a table of **pros and cons** of each alternative:
 <td align="center" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td align="center" width="250">
-<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
-</td>
+<td align="center" width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/V_sign.png" alt="" </td>
 </tr>
 <tr>
 <td width="250">
 <p>Implementing a real-time action based on an event like a Golden Gate update, when the action depends on multiple data systems</p>
 </td>
-<td align="center" width="300">
-<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
-</td>
+<td align="center" width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/V_sign.png" alt="" </td>
 <td align="center" width="250">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
@@ -108,9 +99,7 @@ Below is a table of **pros and cons** of each alternative:
 <td align="center" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td align="center" width="250">
-<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
-</td>
+<td align="center" width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/V_sign.png" alt="" </td>
 </tr>
 <tr>
 <td width="250">
@@ -119,9 +108,7 @@ Below is a table of **pros and cons** of each alternative:
 <td align="center" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td align="center" width="250">
-<h2><span style="color: #00ff00;"><strong>+</strong></span></h2>
-</td>
+<td align="center" width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/V_sign.png" alt="" </td>
 </tr>
 </tbody>
 </table>
