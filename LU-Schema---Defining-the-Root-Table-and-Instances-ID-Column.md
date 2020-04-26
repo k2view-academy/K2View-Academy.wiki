@@ -1,7 +1,7 @@
 ### How do I Define the Root Table and Instances ID Column in an LU Schema?
 
 Each LU Schema must have a Root Table and Instance ID  (Instance PK Column). The instance ID is the unique identifier of each LU instance.
-When creating a Logical Unit using the [Auto Discovery Wizard](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard), the Root Table and the Instance ID column are defined according to the selected Root Table and column in the Wizard. 
+When creating a Logical Unit using the [Auto Discovery Wizard](https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard), the Root Table and the [Instance ID](https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary#instance-id) column are defined according to the selected Root Table and column in the Wizard. 
 
 If you are not using the Auto Discovery Wizard, do the following:
 
