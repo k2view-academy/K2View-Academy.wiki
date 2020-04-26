@@ -1,6 +1,6 @@
-# <ul>
-  <li>Logical Unit (LU)
-    <ul>
+<ul>
+<li><strong>Logical Unit (LU)<strong>
+   <ul>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-Overview">LU Overview</a></li>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-Overview">Create a Logical Unit</li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window">LU Schema Window</li>
@@ -20,10 +20,14 @@
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema,-Changing-a-Root-Table">LU Schema: Change Root Table</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema-Refresh-Options">LU Schema: Refresh LU Options</a></li>
   </li>
+</ul>
 
-# <ul>
-  <li>Fabric Overview
+<ul>
+<li><strong>Fabric Overview<strong
     <ul>
       <li><a href=" https://github.com/k2view-academy/K2View-Academy/wiki/What-is-Fabric%3F">What is Fabric?</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary">Fabric Glossary</a><li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary">Fabric Glossary</a></li>
+</li>
+</ul>
+
 
