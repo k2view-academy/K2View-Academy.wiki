@@ -2,10 +2,10 @@
 <tbody>
 <tr>
 <td width="200">
-<p>Item</p>
+<p><h2><strong>Item<strong></p>
 </td>
 <td width="482">
-<p>Descriptions</p>
+<p><h2><strong>Descriptions<strong></p>
 </td>
 </tr>
 <tr>
