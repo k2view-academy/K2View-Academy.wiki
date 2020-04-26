@@ -67,7 +67,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Table population<strong>
+<h3><strong>Table Population<strong>
 </td>
 <td width="482">
 <p>Defines the data transformation and mapping rules from a source into a targeted LU table. An LU table can contain several table populations.</p>
@@ -148,7 +148,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Data viewer<strong>
+<h3><strong>Data Viewer<strong>
 </td>
 <td width="482">
 <p>A Fabric Studio capability, which allows you to view the Logical Unit Instance stored in memory as a database file.</p>
