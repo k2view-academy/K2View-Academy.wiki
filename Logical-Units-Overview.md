@@ -77,7 +77,7 @@ Below is a table of **pros and cons** of each alternative:
 <td align="center" width="300">
 <h2><span style="color: #ff0000;"><strong>-</strong></span></h2>
 </td>
-<td align-"center" width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/V_sign.png" alt="" </td>
+<td align="center" width="60">&nbsp; <img src="https://k2vacademy.s3.amazonaws.com/Fabric/1_LU_Schema_and_Overview/1.1_LU_Overview/V_sign.png" alt="" </td>
 </tr>
 <tr>
 <td width="250">
