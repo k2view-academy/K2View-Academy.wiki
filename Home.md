@@ -4,4 +4,4 @@
 
 ![Home_Page_Header](https://user-images.githubusercontent.com/61159307/80311736-0e494000-87ea-11ea-92f5-40745775f792.png)
 
-![wiki1](https://user-images.githubusercontent.com/61159307/80312381-9aa93200-87ed-11ea-8d4c-3961a19eacac.png) ![academy](https://user-images.githubusercontent.com/61159307/80312383-9c72f580-87ed-11ea-8c0b-111a62c188a8.png)
+![wiki1](https://user-images.githubusercontent.com/61159307/80312381-9aa93200-87ed-11ea-8d4c-3961a19eacac.png) ![academy](https://user-images.githubusercontent.com/61159307/80312383-9c72f580-87ed-11ea-8c0b-111a62c188a8.png)![academy](https://user-images.githubusercontent.com/61159307/80312383-9c72f580-87ed-11ea-8c0b-111a62c188a8.png)
