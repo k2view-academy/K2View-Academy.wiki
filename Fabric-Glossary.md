@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Logical Unit (LU) / Logical Unit Type (LUT)<strong>
+<h3><strong>LU / LUT<strong>
 </td>
 <td width="482">
 <p>A Logical Unit (LU) or Logical Unit Type (LUT) is a blueprint holding a set of definitions / instructions used to create and maintain the data of a digital entity&nbsp;.</p>
@@ -86,7 +86,7 @@
 <h3><strong>MDB<strong>
 </td>
 <td width="482">
-<p>Micro-database, a data lake used for the storage of each digital entity instance. An MDB is stored as an SQLite file and also as a Blob field in the Cassandra Entity table, depending on the LU Schema&rsquo;s Stored property definition.</p>
+<p>Micro-database, a data lake used for the storage of each digital entity instance. An MDB is stored as an SQLite file and also as a Blob field in the Cassandra Entity table, depending on the stored property definition on the LU Schema.</p>
 </td>
 </tr>
 <tr>
