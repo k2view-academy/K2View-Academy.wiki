@@ -3,8 +3,6 @@
 
 
 ![Home_Page_Header](https://user-images.githubusercontent.com/61159307/80311736-0e494000-87ea-11ea-92f5-40745775f792.png)
-<td align="center" width="780"> <img src="https://user-images.githubusercontent.com/61159307/80312692-469f4d00-87ef-11ea-8184-f0d99ff684d6.png" alt="" </td>
-
 
 ![white](https://user-images.githubusercontent.com/61159307/80313284-a21f0a00-87f2-11ea-9131-59e289e8caf6.png)![Home_page_sign_up](https://user-images.githubusercontent.com/61159307/80313134-c75f4880-87f1-11ea-8483-e14d7832246b.png)
 
