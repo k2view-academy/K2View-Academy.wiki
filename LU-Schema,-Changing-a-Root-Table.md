@@ -1,4 +1,4 @@
-Each LU Schema must have a Root Table and Instance ID (Instance PK) column.  
+Each LU Schema must have a [Root Table](https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary#root-table) and Instance ID (Instance PK) column.  
 
 ## How Can I Change the Root Table? 
 1. Right click the new **Root Table** and then click **Set as: Root**.
