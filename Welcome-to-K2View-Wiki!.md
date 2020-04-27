@@ -1,5 +1,4 @@
-![Home_Page_Header](https://user-images.githubusercontent.com/61159307/80311736-0e494000-87ea-11ea-92f5-40745775f792.png)
-![wiki_header](https://user-images.githubusercontent.com/61159307/80314658-7ce2c980-87fb-11ea-8515-f45ed3d2dc4a.png)
+![wiki welcome](https://user-images.githubusercontent.com/61159307/80379019-31392a00-88a6-11ea-914b-917247887b20.png)
 
 <ul>
 <li><strong>Logical Unit (LU)<strong>
