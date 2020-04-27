@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td width="123">
-<h3><strong>Instance group<strong>
+<h3><strong>Instance Group<strong>
 </td>
 <td width="482">
 <p>A list of Instance IDs (LUIs), used as part of a batch data extraction and transformation into Fabric. Usually constructed by a SQL query.</p>
