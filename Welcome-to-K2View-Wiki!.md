@@ -1,6 +1,14 @@
 ![wiki welcome](https://user-images.githubusercontent.com/61159307/80379019-31392a00-88a6-11ea-914b-917247887b20.png)
 
 <ul>
+<li><strong>Fabric Overview<strong
+    <ul>
+        <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-is-Fabric%3F">What is Fabric?</a></li>
+        <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary">Fabric Glossary</a></li>
+</li>
+</ul>
+
+<ul>
 <li><strong>Logical Unit (LU)<strong>
    <ul>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-Overview">LU Overview</a></li>
@@ -24,12 +32,6 @@
   </li>
 </ul>
 
-<ul>
-<li><strong>Fabric Overview<strong
-    <ul>
-      <li><a href=" https://github.com/k2view-academy/K2View-Academy/wiki/What-is-Fabric%3F">What is Fabric?</a></li>
-<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary">Fabric Glossary</a></li>
-</li>
-</ul>
+
 
 
