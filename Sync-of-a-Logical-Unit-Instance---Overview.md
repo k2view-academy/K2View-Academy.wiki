@@ -1,4 +1,4 @@
-The Sync mechanism synchronizes data between data sources and the Fabric database. During a Sync, extraction and transformation processes are executed on an LU instance (LUI) whereby data is retrieved from the source systems and then loaded into the Fabric database. 
+The Sync mechanism synchronizes data between data sources and the Fabric database. During a Sync, extraction and transformation processes are executed on an LU Instance (LUI) whereby data is retrieved from the source systems and then loaded into the Fabric database. 
  
 **A sync on an LUI can be initiated in two modes**:
 * Proactive Sync , synchronizing LUI proactively by interacting with a CDC tool that feeds Fabric with data changes from source systems. This solution is based on an initial load process that sets a baseline for the data in Fabric before the feeds are received from the CDC tool. 
