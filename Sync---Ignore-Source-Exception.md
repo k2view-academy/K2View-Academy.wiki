@@ -3,7 +3,7 @@
 The Sync process retrieves source data from source systems. By default, an error message is displayed when Fabric fails to connect to a data source or if a data source is unavailable.
 
 For example:
- 
+
 * 	Get Customer 46:
     * 	Customer LU source system = Oracle DB.
     * 	[DB interface name] ( = CRM_DB.
@@ -24,10 +24,13 @@ To do so, use the following Fabric command: set ignore_source_exception:Syntax:
 set ignore_source_exception <true/false>;
 
 Examples:
-set ignore_source_exception true;
-set ignore_source_exception false;
-When setting the ignore_source_exception to True, if Fabric fails to connect to the source system, Fabric does not throw an exception, but rolls back the changes of the LUI whereby the LUI version is not updated.
-Note that if the required LUI is not yet in Fabric, the ignore_source_exception is set to True and the following message is generated: 
-“Not attached <LU Name>”. 
-Click for more information about LU Instance Storage and Versions.
+
+  set ignore_source_exception true;\
+  set ignore_source_exception false;
+
+When setting the ignore_source_exception to True, if Fabric fails to connect to the source system, Fabric does not throw an exception, but rolls back the changes of the LUI whereby the LUI version is not updated.\
+Note that if the required LUI is not yet in Fabric, the ignore_source_exception is set to True and the following message is generated:\
+“Not attached <LU Name>”.
+
+**Click for more information about LU Instance Storage and Versions.**
  
