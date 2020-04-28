@@ -7,3 +7,7 @@ The Sync mechanism synchronizes data between data sources and the Fabric databas
 * Lazy (on-demand) Sync, synchronizing an LUI on demand  . For example, a data sync is initiated for Customer 123 when a CSR in a Call Center triggers a Fabric WS call requesting fresh data for Customer 123. Fabric only updates data in Customer 123 upon request when the data is needed by the user. A Lazy Sync is initiated based on a predefined Sync  method on the LU and the Sync mode.
 
   A Sync on an LUI (like Customer) executes extraction and transformation logic on the LU Tables and then populates them in the LUI. Both LU population  objects and enrichment functions  are executed in a Sync process. 
+
+
+
+
