@@ -79,7 +79,7 @@ To make the structure of the table schema clearer, group or ungroup a list of ta
 </td>
 <td style="width: 414px;">
 <p>Defines the execution order of enrichment functions  using the up and down arrows. Only enrichment functions that are directly related to specific LU tables are included in the display. </p>
-<p>&middot;&nbsp;&nbsp;&nbsp; Only enrichment functions that are directly related to specific LU tables are included in the display.</p>
+
 </td>
 </tr>
 <tr style="mso-yfti-irow: 3; mso-prop-change: 'Einav Velan' 20200412T1629;">
