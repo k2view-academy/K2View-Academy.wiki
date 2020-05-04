@@ -7,7 +7,7 @@ A Decision Function is a Java project function that assesses whether a sync is p
 * Decision functions can be defined at LU Schema, LU Table or Table Population levels.
   * When defined at an LU Schema level, the decision function runs on each Table Population of each table in the LU Schema.  
   * When defined on an LU Table, the decision function runs over each Table Population in the LU Table.
-  * If the decision function returns the same result for each population, it is recommended to set it on the Root Table’s population. Then invoke the skipSync() method in the decision function code to skip the sync of the LUI if the conditions of the sync are not met. This way, Fabric performs a one-time execution of the decision function on each LUI instead of executing the decision function on each population. 
+  * If the decision function returns the same result for each population, it is recommended to set it on the Root Table’s population. Then invoke the [skipSync() method](https://github.com/k2view-academy/K2View-Academy/wiki/Skip-Sync) in the decision function code to skip the sync of the LUI if the conditions of the sync are not met. This way, Fabric performs a one-time execution of the decision function on each LUI instead of executing the decision function on each population. 
   * When defined for a Table Population, the decision function runs on the defined population.
 
 [**Click for more information about Creating a Decision Function.**](https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions#how-can-i-create-a-decision-function)\
