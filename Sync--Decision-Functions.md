@@ -29,7 +29,7 @@ Decision functions are required when the sync on an LUI needs specific logic to 
   * Schema modifications. The decision function returns True only for LU Tables that have changed since the last LUI sync, i.e. only populations of the modified LU Tables are executed by the Sync process.
 
 **Click for more information about Environments Management in Fabric.**\
-**Click for Code Examples of Decision Functions.**
+[**Click for Code Examples of Decision Functions.**](https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions)
 
 **Example 2**
 
