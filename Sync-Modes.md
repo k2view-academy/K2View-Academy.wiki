@@ -79,7 +79,7 @@ This checkbox defines the sync mode of the first get of each LU instance after t
 * The Sync mode is set to FORCE for the first get of each LU instance even if the **Force Upgrade Post Deploy** checkbox is later unchecked, the LU is redeployed, and the instance was not synchronized when the **Force Upgrade Post Deploy** checkbox is still checked.
 
 **Example 1:**
-* Set the Sync Method of Customer LU to **None**.
+* Set the [Sync Method](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Methods) of Customer LU to **None**.
 * Get Customer no. 1.
 * Update the source DB for Customer no. 1. 
 * Check the **Force Upgrade Post Deploy** checkbox for Fabric development server and redeploy Customer LU to this server. 
@@ -88,7 +88,7 @@ This checkbox defines the sync mode of the first get of each LU instance after t
 * Get again Customer 1.  This time Customer no. 1 is **not** synchronized, **since the Sync mode is set back to ON for Customer no. 1 after his first sync**, initiated after checking the **Force Upgrade Post Deploy** checkbox.
 
 **Example 2:**
-* Set the Sync Method of Customer LU to **None**.
+* Set the [Sync Method](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Methods) of Customer LU to **None**.
 * Get Customers no. 1 and 2.
 * Update the source DB for Customers no. 1 and 2.
 * Check the **Force Upgrade Post Deploy** checkbox for Fabric development server and redeploy Customer LU to this server. 
