@@ -75,7 +75,7 @@ In this example, it is recommended to use the skipSync() method in the decision 
 
 **Click for more information about Creating Functions**.\
 **Click for more information about Decision Function Checks and Considerations.**\
-**Click for more information about Decision Function Code Examples.**
+[**Click for more information about Decision Function Code Examples.**](https://github.com/k2view-academy/K2View-Academy/wiki/Decision-Function-Checks-and-Considerations-Table#decision-functions---code-examples)
 
 
 
