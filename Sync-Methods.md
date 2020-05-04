@@ -202,7 +202,7 @@ The Truncate Before Sync property can be set on an LU Table or a Table Populatio
 </tr>
 <tr>
 <td style="width: 155px;">
-<p><strong><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Methods#sync-methods">Decision Function &nbsp;</a></strong></p>
+<p><strong><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions">Decision Function &nbsp;</a></strong></p>
 </td>
 <td style="width: 395px;">
 <p>Requires specific logic to check if the data needs to be synced from the source.</p>
