@@ -55,7 +55,7 @@ SYNTAX: SET SYNC <SYNC MODE>;
 </td>
 <td style="width: 316px;">
 <p>Synchronization is performed on every operation on the Fabric LU instance, regardless of the sync method definitions for the LU.</p>
-<p>The only exception to this rule is when using a decision function. If the decision function returns False, then the data will not be synced.</p>
+<p>The only exception to this rule is when using a [decision function](https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions). If the decision function returns False, then the data will not be synced.</p>
 </td>
 </tr>
 </tbody>
