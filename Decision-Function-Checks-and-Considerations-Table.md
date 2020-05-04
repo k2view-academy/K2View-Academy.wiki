@@ -1,12 +1,132 @@
 When a decision function returns False it always skips a sync. Therefore, when writing decision function code, always refer to the Decision Function Checks and Considerations Table below.
 
+<table>
+<tbody>
+<tr>
+<td width="132">
+<p><strong>Check</strong></p>
+</td>
+<td width="472">
+<p>Should the Sync on the LUI be skipped?</p>
+</td>
+</tr>
+<tr>
+<td width="132">
+<p><strong>Consideration</strong></p>
+</td>
+<td width="472">
+<p>When defining a decision function on the LU Schema, the decision function runs on every population in the LU Schema.</p>
+<p>If the decision function returns the same result for each population, it is recommended to set it on the Root Table&rsquo;s population. Then invoke the <strong>skipSync()</strong> method in the decision function code to skip the sync of the LUI if the conditions of the sync are not met. This way, Fabric performs a one-time execution of the decision function on each LUI instead of executing the decision function on each population.</p>
+<p>For example, setting the decision functions to check whether the current time is during peak or off-peak hours.</p>
+</td>
+</tr>
+<tr>
+<td width="132">
+<p><strong>Fabric Function</strong></p>
+</td>
+<td width="472">public static&nbsp;void&nbsp;skipSync()</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td width="132">
+<p><strong>Check</strong></p>
+</td>
+<td width="472">
+<p>Is it a first sync?</p>
+</td>
+</tr>
+<tr>
+<td width="132">
+<p><strong>Consideration</strong></p>
+</td>
+<td width="472">
+<p>If the instance does not exist in Fabric and this is the first sync, consider enabling the sync on the LU instance.</p>
+</td>
+</tr>
+<tr>
+<td width="132">
+<p><strong>Fabric Function</strong></p>
+</td>
+<td width="472">
+<p>public static&nbsp;boolean&nbsp;isFirstSync()</p>
+<p>Returns:</p>
+<p>&middot;&nbsp;&nbsp;&nbsp; First sync = True.</p>
+<p>&middot;&nbsp;&nbsp;&nbsp; Subsequent sync = False.</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td width="132">
+<p><strong>Check</strong></p>
+</td>
+<td width="472">
+<p>What is the sync mode?</p>
+</td>
+</tr>
+<tr>
+<td width="132">
+<p><strong>Consideration</strong></p>
+</td>
+<td width="472">
+<p>Check the session&rsquo;s sync mode. Consider enabling a sync on the LUI&rsquo;s ID when the sync mode is set to FORCE.</p>
+</td>
+</tr>
+<tr>
+<td width="132">
+<p><strong>Fabric Function</strong></p>
+</td>
+<td width="472">public static&nbsp;<a href="https://docs.oracle.com/javase/8/docs/api/java/lang/String.html?is-external=true">String</a>&nbsp;getSyncMode()
+<p>Returns:</p>
+<p>Current sync mode.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<table>
+<tbody>
+<tr>
+<td width="132">
+<p><strong>Check</strong></p>
+</td>
+<td width="472">
+<p>Has the LU Schema Changed Since the Last Sync?</p>
+</td>
+</tr>
+<tr>
+<td width="132">
+<p><strong>Consideration</strong></p>
+</td>
+<td width="472">
+<p>If the LU schema has changed since the last sync of the LUI, consider synchronizing the instance to include the latest LU Schema changes.</p>
+</td>
+</tr>
+<tr>
+<td width="132">
+<p><strong>Fabric Function</strong></p>
+</td>
+<td width="472">public static&nbsp;boolean&nbsp;isStructureChanged()
+<p>Returns:</p>
+<p>True / False.</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 
 
-**Click to go to the Decision Functions Overview.**\
-**Click for more information about Sync Modes.**\
-**Click for more information about Sync Scenarios.**\
-**Click for more information about the Skip Sync Method.**
+[**Click to go to the Decision Functions Overview.**](https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions)\
+[**Click for more information about Sync Modes.**](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Modes)\
+[**Click for more information about Sync Scenarios.**](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Behavior---Summary-Table)\
+[**Click for more information about the Skip Sync Method.**](https://github.com/k2view-academy/K2View-Academy/wiki/Skip-Sync)
 
 Click to display a list of Fabric API: http://<Fabric IP address>:3213/static/doc/user-api/index.html
 
