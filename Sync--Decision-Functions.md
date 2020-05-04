@@ -12,7 +12,7 @@ A Decision Function is a Java project function that assesses whether a sync is p
 
 [**Click for more information about Creating a Decision Function.**](https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions#how-can-i-create-a-decision-function)\
 **Click for more information about Sync Levels.**\
-**Click for more information about the Skip Sync Method.**
+[**Click for more information about the Skip Sync Method.**](https://github.com/k2view-academy/K2View-Academy/wiki/Skip-Sync)
 
 ### Decision Functions for LUI Sync- Example Use Cases
 Decision functions are required when the sync on an LUI needs specific logic to examine whether the data is synced from the source.
