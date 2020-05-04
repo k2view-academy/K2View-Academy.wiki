@@ -21,7 +21,7 @@ SYNTAX: SET SYNC <SYNC MODE>;
 <p>ON</p>
 </td>
 <td style="width: 146px;">
-<p>Run Sync according the Sync method &nbsp;(None, Time Interval, Inherited and Decision Function)</p>
+<p>Run Sync according the [Sync method](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Methods) &nbsp;(None, Time Interval, Inherited and Decision Function)</p>
 </td>
 <td style="width: 316px;">
 <ul>
