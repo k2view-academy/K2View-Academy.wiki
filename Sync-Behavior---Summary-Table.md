@@ -1,4 +1,4 @@
-A Sync is influenced by the Sync Method, Properties  and Sync Mode  (ON / OFF / FORCE), as described in the following table: 
+A Sync is influenced by the [Sync Method](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Methods), Properties  and [Sync Mode](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Modes)  (ON / OFF / FORCE), as described in the following table: 
 
 <table width="106%">
 <tbody>
