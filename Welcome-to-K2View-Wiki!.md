@@ -1,17 +1,16 @@
 ![wiki welcome](https://user-images.githubusercontent.com/61159307/80379019-31392a00-88a6-11ea-914b-917247887b20.png)
 
-
+<details>
+<summary markdown="span"><strong>Fabric Overview<strong></summary>
 <ul>
-<li><strong>Fabric Overview<strong
-    <ul>
         <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/What-is-Fabric%3F">What is Fabric?</a></li>
         <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Fabric-Glossary">Fabric Glossary</a></li>
-</li>
 </ul>
+</details>
 
+<details>
+<summary markdown="span"><strong>Logical Unit (LU)<strong></summary>
 <ul>
-<li><strong>Logical Unit (LU)<strong>
-   <ul>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Units-Overview">LU Overview</a></li>
       <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Create-a-Logical-Unit-Overview">Create a Logical Unit</li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Logical-Unit-Schema-Window">LU Schema Window</li>
@@ -30,13 +29,15 @@
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema---Group-and-Ungroup-Tables">LU Schema: Group and Ungroup Tables</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema,-Changing-a-Root-Table">LU Schema: Change Root Table</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/LU-Schema-Refresh-Options">LU Schema: Refresh LU Options</a></li>
-  </li>
+</ul>
+</details>
 
-# <ul>
-  <li>Sync LUI
-    <ul>
-      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-of-a-Logical-Unit-Instance---Overview">Sync LUI Overview</a></li>
-      <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Modes">Sync Modes</li>
+<details>
+<summary markdown="span"><strong>Sync LUI<strong></summary>
+<ul>
+  
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-of-a-Logical-Unit-Instance---Overview">Sync LUI Overview</a></li>
+<li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Modes">Sync Modes</li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync---Ignore-Source-Exception">Sync- Ignore Source Exception</li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Methods">Sync Methods</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions">Sync – Decision Functions</a></li>
@@ -46,8 +47,8 @@
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Skip-Sync">Skip Sync</a></li>
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Behavior---Summary-Table">Sync Behavior Summary</a></li>
 
-  </li>
 </ul>
+</details>
 
 
 
