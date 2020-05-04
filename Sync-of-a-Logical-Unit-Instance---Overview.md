@@ -10,5 +10,6 @@ The Sync mechanism synchronizes data between data sources and the Fabric databas
 
 
 
-![Previous](https://user-images.githubusercontent.com/61159307/81024119-1bfe6580-8e7b-11ea-9fcd-0db5b4305d33.png)              ![Next](https://user-images.githubusercontent.com/61159307/81024125-1e60bf80-8e7b-11ea-81e1-c86fedc19623.png)
+![Previous](https://user-images.githubusercontent.com/61159307/81024119-1bfe6580-8e7b-11ea-9fcd-0db5b4305d33.png)              <img align="right" width="62" height="54" src="https://user-images.githubusercontent.com/61159307/81024125-1e60bf80-8e7b-11ea-81e1-c86fedc19623.png/62/54">
+![Next](https://user-images.githubusercontent.com/61159307/81024125-1e60bf80-8e7b-11ea-81e1-c86fedc19623.png)
 
