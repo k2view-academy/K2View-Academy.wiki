@@ -25,7 +25,7 @@ Sync properties can be defined on an LU Schema, LU Table, or Table Population le
 <p><strong>Parameters<strong></p>
 </td>
 <td width="500">
-<p>Settings of the selected Sync method. For more details see the Sync Methods section below.</p>
+<p>Settings of the selected Sync method. For more details see the <a href="https://github.com/k2view-academy/K2View-Academy/wiki/Auto-Discovery-Wizard#step-1-define-the-db-interface">Sync Methods section below &nbsp;</a>.</p>
 </td>
 </tr>
 <tr>
