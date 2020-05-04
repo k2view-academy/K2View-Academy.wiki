@@ -61,7 +61,7 @@ Run a sync during off-peak hours.
 A decision function can check the current date and time. 
 * If the current date and time = off-peak, return True to Sync the LUI.
 * If the current date and time = peak, return False to skip the Sync.\
-In this example, it is recommended to use the skipSync() method in the decision function to perform a one-time execution of the decision function per LUI.
+In this example, it is recommended to use the [skipSync() method](https://github.com/k2view-academy/K2View-Academy/wiki/Skip-Sync) in the decision function to perform a one-time execution of the decision function per LUI.
 
 ### How Can I Create a Decision Function?
 1.	Go to the **Project Tree**, click the **LU** or **Shared Objects** and then right click the **Java folder**.
