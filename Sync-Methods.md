@@ -107,7 +107,7 @@ Sync properties can be defined on an LU Schema, LU Table, or Table Population le
 </tbody>
 </table>
 
-### Decision Function
+### [Decision Function](https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions)
 <table>
 <thead>
 <tr>
