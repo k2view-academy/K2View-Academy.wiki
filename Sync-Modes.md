@@ -107,7 +107,7 @@ public static String getSyncMode();
 This method can be invoked by a decision function. For example:
 If the sync mode is FORCE, then return True to sync the instance. Else, do not sync the instance.
 
-Click to open the list of Fabric API: [http://<Fabric IP address>:3213/static/doc/user-api/index.html](http://<Fabric IP address>:3213/static/doc/user-api/index.html)
+Click to open the list of Fabric API: http://<Fabric IP address>:3213/static/doc/user-api/index.html
 
 
 
