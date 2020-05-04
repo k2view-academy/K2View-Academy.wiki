@@ -40,7 +40,7 @@ Sync properties can be defined on an LU Schema, LU Table, or Table Population le
 </tbody>
 </table>
 
-Click for more information about Set Timeout for Sync. 
+[Click for more information about Set Timeout for Sync](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Timeout). 
 
 ## Sync Methods 
 ### None 
