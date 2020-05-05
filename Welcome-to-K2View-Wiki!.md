@@ -33,7 +33,7 @@
 </details>
 
 <details>
-<summary markdown="span"><strong>Sync LUI<strong></summary>
+<summary markdown="span"><strong>Sync LU Instance<strong></summary>
 <ul>
   
 <li><a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-of-a-Logical-Unit-Instance---Overview">Sync LUI Overview</a></li>
