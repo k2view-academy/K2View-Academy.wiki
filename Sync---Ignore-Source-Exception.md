@@ -34,3 +34,5 @@ Note that if the required LUI is not yet in Fabric, the ignore_source_exception 
 
 **Click for more information about LU Instance Storage and Versions.**
  
+
+![Previous](https://k2vacademy.s3.amazonaws.com/General/Previous.png)[<img align="right" width="60" height="54" src="https://k2vacademy.s3.amazonaws.com/General/Next.png">](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Modes)
