@@ -10,5 +10,6 @@ The Sync mechanism synchronizes data between data sources and the Fabric databas
 
 
 
-![Previous](https://user-images.githubusercontent.com/61159307/81024119-1bfe6580-8e7b-11ea-9fcd-0db5b4305d33.png)![Next](https://user-images.githubusercontent.com/61159307/81024125-1e60bf80-8e7b-11ea-81e1-c86fedc19623.png)
+![Previous](https://user-images.githubusercontent.com/61159307/81024119-1bfe6580-8e7b-11ea-9fcd-0db5b4305d33.png)[![Next](https://user-images.githubusercontent.com/61159307/81024125-1e60bf80-8e7b-11ea-81e1-c86fedc19623.png)]
 
+[![Home_Page_Wiki](https://user-images.githubusercontent.com/61159307/80313146-d47c3780-87f1-11ea-9028-69e025a602a2.png)](https://github.com/k2view-academy/K2View-Academy/wiki/Welcome-to-K2View-Wiki!)
