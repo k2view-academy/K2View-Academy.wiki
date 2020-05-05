@@ -265,3 +265,5 @@ The Truncate Before Sync property can be set on an LU Table or a Table Populatio
 </tr>
 </tbody>
 </table>
+
+![Previous](https://k2vacademy.s3.amazonaws.com/General/Previous.png)[<img align="right" width="60" height="54" src="https://k2vacademy.s3.amazonaws.com/General/Next.png">](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Modes)
