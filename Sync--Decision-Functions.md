@@ -77,7 +77,7 @@ In this example, it is recommended to use the [skipSync() method](https://github
 [**Click for more information about Decision Function Checks and Considerations.**](https://github.com/k2view-academy/K2View-Academy/wiki/Decision-Function-Checks-and-Considerations-Table)\
 [**Click for more information about Decision Function Code Examples.**](https://github.com/k2view-academy/K2View-Academy/wiki/Decision-Function-Checks-and-Considerations-Table#decision-functions---code-examples)
 
-
+![Previous](https://k2vacademy.s3.amazonaws.com/General/Previous.png)[<img align="right" width="60" height="54" src="https://k2vacademy.s3.amazonaws.com/General/Next.png">](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Modes)
 
 
 
