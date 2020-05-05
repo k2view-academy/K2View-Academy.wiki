@@ -22,7 +22,7 @@ SYNTAX: SET SYNC <SYNC MODE>;
 <p>ON</p>
 </td>
 <td style="width: 146px;">
-<p>Run Sync according the [Sync method](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Methods) &nbsp;(None, Time Interval, Inherited and Decision Function)</p>
+<p>Run Sync according the <a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Methods">Sync method&nbsp;</a> (None, Time Interval, Inherited and Decision Function)</p>
 </td>
 <td style="width: 316px;">
 <ul>
@@ -56,7 +56,7 @@ SYNTAX: SET SYNC <SYNC MODE>;
 </td>
 <td style="width: 316px;">
 <p>Synchronization is performed on every operation on the Fabric LU instance, regardless of the sync method definitions for the LU.</p>
-<p>The only exception to this rule is when using a [decision function](https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions). If the decision function returns False, then the data will not be synced.</p>
+<p>The only exception to this rule is when using a <a href="https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions">decision function</a>. If the decision function returns False, then the data will not be synced.</p>
 </td>
 </tr>
 </tbody>
