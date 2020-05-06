@@ -176,7 +176,7 @@ Click for more information about LU Sync Levels.
 The Truncate Before Sync property can be set on an LU Table or a Table Population. When Truncate Before Sync = True, whether on the LU Table or on one of its populations, the entire LU Table is truncated before the related populations are executed for this LU Table. Therefore, there is a logical dependence between this setting and the Sync mode.
 
 ## Sync Methods - Use Cases
-<table style="width: 618px;">
+<table style="width: 705px;">
 <tbody>
 <tr>
 <td style="width: 550px;" colspan="2">
@@ -212,16 +212,16 @@ The Truncate Before Sync property can be set on an LU Table or a Table Populatio
 </table>
 
 ### EXAMPLES
-<table width="618">
+<table width="705">
 <thead>
 <tr>
 <td width="72">
 <p><strong>Sync Method</strong></p>
 </td>
-<td width="252">
+<td width="315">
 <p><strong>Example 1</strong></p>
 </td>
-<td width="294">
+<td width="315">
 <p><strong>Example 2</strong></p>
 </td>
 </tr>
