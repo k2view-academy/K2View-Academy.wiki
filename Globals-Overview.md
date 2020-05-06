@@ -16,8 +16,10 @@ If the same Global is defined at both Shared Objects and Logical Unit levels, th
 
 ### How do I Create or Edit a Global?
 1. Do either:\
-    a. Go to the **Project Tree**, click **Logical Units > <LU name> -> Java** and then click **Globals.java** to open **Globals** window. \
-     b. Go to the **Project Tree**, click **Shared Objects > Java** and then click **SharedGlobals.java** to open **Globals** window. 
+    a. Go to the **Project Tree**, click **Logical Units > <LU name> -> Java** and then click **Globals.java** to open 
+    **Globals** window. \
+    b. Go to the **Project Tree**, click **Shared Objects > Java** and then click **SharedGlobals.java** to open 
+    **Globals** window. 
 
 2. Populate the settings as follows:\
   a.	Enter a **Global Name** in the **Name** column.\
