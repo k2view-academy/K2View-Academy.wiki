@@ -37,3 +37,8 @@
 
 <div style="color: red">test</div>
 <font color="blue">test</font>
+
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
