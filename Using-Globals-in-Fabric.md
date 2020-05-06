@@ -46,7 +46,7 @@ Globals can be overridden via the Fabric Server using Fabric commands **without 
 * Only Globals that are not defined as Final can be overridden. 
 * Globals defined as Final on a Shared Objects level but are not defined as Final under the same name on an LU level, can be overridden in the context of this LU only.
 
-**Click for more information about Globals Override Commands.** 
+**Click for more information about [Globals Override Commands](https://github.com/k2view-academy/K2View-Academy/wiki/Globals-Overview).** 
 
 
 
