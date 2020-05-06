@@ -33,3 +33,7 @@
 <div class="text-purple mb-2">
   .text-purple on white
 </div>
+
+
+<div style="color: red">test</div>
+<font color="red">test</font>
