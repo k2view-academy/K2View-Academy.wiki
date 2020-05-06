@@ -59,7 +59,9 @@ A Sync is influenced by the [Sync Method](https://github.com/k2view-academy/K2Vi
 <p><strong>&nbsp;</strong></p>
 </td>
 <td width="6%">
-<p><strong>true</strong></p>
+<p>```diff
++ true
+```<strong>true</strong></p>
 </td>
 <td width="7%">
 <p><strong>false</strong></p>
