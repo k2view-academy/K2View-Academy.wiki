@@ -180,3 +180,5 @@ A Sync is influenced by the [Sync Method](https://github.com/k2view-academy/K2Vi
 </table>
 
 Note that when the Sync mode = OFF Fabric does not perform a sync. 
+
+[![Previous](https://k2vacademy.s3.amazonaws.com/General/Previous.png)](https://github.com/k2view-academy/K2View-Academy/wiki/Skip-Sync)
