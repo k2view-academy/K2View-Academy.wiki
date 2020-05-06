@@ -36,4 +36,4 @@
 
 
 <div style="color: red">test</div>
-<font color="red">test</font>
+<font color="blue">test</font>
