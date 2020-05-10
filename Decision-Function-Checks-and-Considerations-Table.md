@@ -188,6 +188,7 @@ return syncInd;
 
 Add a decision function on the LU Schema level to check if the current time is during peak hours or if this sync is the first sync of the LUI. If the current time is during peak hours and the instance already exists in Fabric, skip the sync of the LUI.
 
+```java
 Boolean syncInd = false;\
 Boolean offPeak=true;\
 LocalTime start = LocalTime.parse( "09:00:00" );\
@@ -207,7 +208,7 @@ if(!syncInd)\
      skipSync();
 
 return syncInd;
-
+```
 Note that the fnCheckSourceEnv , fnCheckSourceVersion, and fnCheckOffPeak functions are displayed in the Demo Fabric Project under the Code tab.
 
 [![Previous](https://k2vacademy.s3.amazonaws.com/General/Previous.png)](https://github.com/k2view-academy/K2View-Academy/wiki/Sync--Decision-Functions)[<img align="right" width="60" height="54" src="https://k2vacademy.s3.amazonaws.com/General/Next.png">](https://github.com/k2view-academy/K2View-Academy/wiki/Sync-Method--Levels)
